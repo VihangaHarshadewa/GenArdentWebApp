@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/e25e4913-0f01-4dd7-b9c6-b99cb9df0e9b" alt="App Screenshot" width="750" />
+</p>
+
 # Gen-Ardent Immigration
 
 A multi-page, responsive website for **Gen-Ardent Immigration Inc**, covering Canadian immigration, other destination countries, and legal services.
@@ -81,6 +85,4 @@ Folder names are lowercase and case-sensitive on most web servers, so keep them 
 
 It is a static site, so it can be hosted anywhere: GitHub Pages, Netlify, Vercel, Cloudflare Pages, or any standard web host. Upload the project contents as they are.
 
-## Contact
 
-Gen-Ardent Immigration Inc — info@genardent.com
