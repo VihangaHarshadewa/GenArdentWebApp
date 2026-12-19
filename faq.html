@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<head>
+<title>FAQ | Frequently Asked Questions | Gen-Ardent Immigration</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+.page-header { 
+    background: var(--gradient-hero); 
+    padding: 120px 0 80px; 
+    position: relative; 
+    overflow: hidden; 
+}
+.page-header::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image08.jpg') center/cover; 
+    opacity: 0.1; 
+}
+
+.page-header h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2rem, 5vw, 3.5rem); 
+    font-weight: 800; 
+    color: white; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.page-header p { 
+    color: rgba(255,255,255,0.7); 
+    font-size: 1.1rem; 
+    position: relative; 
+    z-index: 1; 
+    max-width: 600px; 
+}
+
+.faq-section { 
+    padding: 80px 0; 
+}
+
+.faq-search { 
+    max-width: 600px;
+    margin: 0 auto 60px; 
+}
+
+.faq-search .input-group {
+    border-radius: 50px;
+    overflow: hidden;
+    border: 2px solid var(--input-border);
+    background: var(--input-bg);
+    transition: all 0.3s;
+}
+
+.faq-search .input-group:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(196,30,58,0.10);
+}
+
+.faq-search .input-group-text {
+    background: transparent !important;
+    border: none !important;
+    padding-left: 20px;
+    padding-right: 8px;
+    color: var(--gray);
+}
+
+.faq-search-input {
+    border: none !important;
+    background: transparent !important;
+    padding: 16px 24px 16px 8px;
+    font-size: 1rem;
+    color: var(--dark);
+    outline: none;
+    box-shadow: none !important;
+}
+
+.faq-search-input:focus {
+    box-shadow: none !important;
+}
+
+.faq-category { 
+    margin-bottom: 40px; 
+}
+
+.faq-category-title { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 700; 
+    font-size: 1.5rem; 
+    margin-bottom: 20px; 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+
+.faq-category-title i { 
+    width: 40px; 
+    height: 40px; 
+    background: var(--gradient-primary); 
+    border-radius: 10px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    font-size: 1rem; 
+}
+
+.accordion-item { 
+    border: none; 
+    margin-bottom: 12px; 
+    border-radius: 16px; 
+    overflow: hidden; 
+    background: var(--card-bg); 
+    box-shadow: var(--shadow-soft); 
+}
+
+.accordion-button { 
+    border-radius: 16px !important; 
+    padding: 20px 24px; 
+    font-weight: 600; 
+    background: var(--card-bg); 
+    border: none; 
+    color: var(--dark); 
+}
+
+.accordion-button::after { 
+    filter: var(--accordion-icon-filter, none);
+}
+
+.accordion-button:not(.collapsed) { 
+    background: var(--primary); 
+    color: white; 
+    box-shadow: 0 8px 30px rgba(196,30,58,0.2); 
+}
+
+.accordion-button:focus { 
+    box-shadow: none; 
+}
+
+.accordion-body { 
+    padding: 24px;
+    background: var(--card-bg); 
+    color: var(--gray); 
+    line-height: 1.7; 
+}
+
+.accordion-body strong { 
+    color: var(--dark); 
+}
+
+.no-results { 
+    text-align: center; 
+    padding: 60px 20px; 
+    color: var(--gray);
+ }
+
+.no-results i { 
+    font-size: 3rem; 
+    color: #e2e8f0; 
+    margin-bottom: 16px;
+}
+
+</style>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+        <div class="loader-maple">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L55 25 L75 15 L65 35 L85 30 L70 45 L90 50 L70 55 L85 70 L65 65 L75 85 L55 75 L50 95 L45 75 L25 85 L35 65 L15 70 L30 55 L10 50 L30 45 L15 30 L35 35 L25 15 L45 25 Z"/>
+            </svg>
+        </div>
+        <div class="loader-text">GEN-ARDENT</div>
+    </div>
+</div>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex align-items-center gap-4">
+                <a href="tel:+94112345678"><i class="bi bi-telephone-fill me-1"></i> +94 11 234 5678</a>
+                <a href="mailto:info@genardent.com"><i class="bi bi-envelope-fill me-1"></i> info@genardent.com</a>
+            </div>
+            <div class="col-md-6 text-md-end d-none d-md-block">
+                <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo/logo.png" class="brand-logo" width="60" height="auto">
+            Gen-Ardent
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="canada-immigration.html"><i class="bi bi-flag-fill me-2 text-danger"></i>Canada Immigration</a></li>
+                        <li><a class="dropdown-item" href="other-countries.html"><i class="bi bi-globe me-2 text-primary"></i>Other Countries</a></li>
+                        <li><a class="dropdown-item" href="legal-services.html"><i class="bi bi-shield-check me-2 text-success"></i>Legal Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="success-stories.html">Success Stories</a></li>
+                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link active" href="faq.html">FAQ</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="contact.html#consultation" class="btn btn-consult">Book Consultation</a>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <div class="nav-search" id="navSearch">
+                        <button type="button" class="nav-search-toggle" id="navSearchToggle" onclick="toggleNavSearch(event)" aria-label="Search" aria-expanded="false" title="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        <div class="nav-search-dropdown">
+                            <form class="nav-search-form" onsubmit="return submitNavSearch(event)">
+                                <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search the site..." autocomplete="off" aria-label="Search the site">
+                                <button type="submit" class="nav-search-submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+                            </form>
+                            <div class="nav-search-results" id="navSearchResults"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find answers to common questions about Canadian immigration, visas, and our services.</p>
+    </div>
+</section>
+
+<section class="faq-section">
+    <div class="container">
+        <!-- Search -->
+        <div class="faq-search reveal">
+            <div class="input-group shadow-sm">
+                <span class="input-group-text"><i class="bi bi-search"></i></span>
+                <input type="text" class="form-control faq-search-input" id="faqSearch" placeholder="Search questions..."onkeyup="searchFAQ()">
+            </div>  
+        </div>
+
+        
+        <!-- General Immigration -->
+        <div class="faq-category reveal" data-category="general">
+            <h3 class="faq-category-title"><i class="bi bi-globe-americas"></i> General Immigration</h3>
+            <div class="accordion" id="faqGeneral">
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            <i class="bi bi-question-circle-fill me-2"></i> How long does the Canadian immigration process take?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqGeneral">
+                        <div class="accordion-body">
+                            Processing times vary by program. <strong>Express Entry</strong> typically takes 6-8 months from submission to decision. <strong>Provincial Nominee Programs</strong> can take 12-18 months. <strong>Family sponsorship</strong> ranges from 12-24 months depending on the relationship. We provide realistic timelines during your initial consultation and keep you updated throughout the process.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            <i class="bi bi-question-circle-fill me-2"></i> What is the minimum CRS score needed for Express Entry?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqGeneral">
+                        <div class="accordion-body">
+                            The minimum CRS score varies with each draw. In 2026, general draws have ranged from <strong>480-520 points</strong>. However, category-based draws for healthcare, STEM, trades, and transport occupations often have lower thresholds (around <strong>390-430 points</strong>). We assess your profile and recommend strategies to improve your score, such as retaking language tests, gaining additional work experience, or pursuing provincial nominations.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            <i class="bi bi-question-circle-fill me-2"></i> Can I apply for Canadian immigration without a job offer?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqGeneral">
+                        <div class="accordion-body">
+                            <strong>Yes!</strong> Many pathways do not require a job offer. The <strong>Federal Skilled Worker Program</strong> and <strong>Canadian Experience Class</strong> under Express Entry are based on your skills, education, language ability, and work experience. A job offer can add 50-200 CRS points but is not mandatory. Some Provincial Nominee Programs also do not require a job offer.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Study Visas -->
+        <div class="faq-category reveal" data-category="study">
+            <h3 class="faq-category-title"><i class="bi bi-book"></i> Study Visas</h3>
+            <div class="accordion" id="faqStudy">
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                            <i class="bi bi-question-circle-fill me-2"></i> What are the requirements for a Canadian study permit?
+                        </button>
+                    </h2>
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqStudy">
+                        <div class="accordion-body">
+                            To obtain a Canadian study permit, you need: (1) <strong>Acceptance letter</strong> from a designated learning institution (DLI), (2) <strong>Proof of funds</strong> showing you can cover tuition and living expenses (approx. CAD $10,000/year), (3) <strong>Valid passport</strong>, (4) <strong>Clean criminal record</strong> (police certificate), (5) <strong>Medical exam</strong> if required, and (6) <strong>Intent to leave Canada</strong> after studies (though PGWP allows you to stay and work).
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                            <i class="bi bi-question-circle-fill me-2"></i> Can I work while studying in Canada?
+                        </button>
+                    </h2>
+                    <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqStudy">
+                        <div class="accordion-body">
+                            <strong>Yes!</strong> With a valid study permit, you can work <strong>up to 20 hours per week</strong> during academic sessions and <strong>full-time during scheduled breaks</strong> (winter/summer holidays). Your study permit must explicitly state work authorization. After graduation, you can apply for a <strong>Post-Graduation Work Permit (PGWP)</strong> valid for up to 3 years, which is a direct pathway to permanent residency.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                            <i class="bi bi-question-circle-fill me-2"></i> What scholarships are available for Sri Lankan students?
+                        </button>
+                    </h2>
+                    <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqStudy">
+                        <div class="accordion-body">
+                            We partner with 50+ Canadian institutions offering scholarships up to <strong>50% tuition waiver</strong> for Sri Lankan students. Top scholarships include: <strong>Lester B. Pearson (full ride)</strong> at U of T, <strong>International Leader of Tomorrow</strong> at UBC (up to 50%), <strong>Entrance Scholarships</strong> at McGill ($3K-$12K), and <strong>Waterloo International</strong> (up to 40%). We match your academic profile with the best scholarship opportunities.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Work Visas -->
+        <div class="faq-category reveal" data-category="work">
+            <h3 class="faq-category-title"><i class="bi bi-briefcase"></i> Work Visas</h3>
+            <div class="accordion" id="faqWork">
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                            <i class="bi bi-question-circle-fill me-2"></i> What is an LMIA and do I need one?
+                        </button>
+                    </h2>
+                    <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqWork">
+                        <div class="accordion-body">
+                            A <strong>Labour Market Impact Assessment (LMIA)</strong> is a document from Employment and Social Development Canada (ESDC) that confirms no Canadian worker is available for the job. Most employer-specific work permits require an LMIA. However, <strong>LMIA-exempt</strong> categories exist, including: intra-company transfers, CUSMA professionals, international agreements (CETA), and the <strong>International Mobility Program</strong>. We determine the best pathway for your situation.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                            <i class="bi bi-question-circle-fill me-2"></i> Which professions are in high demand in Canada?
+                        </button>
+                    </h2>
+                    <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqWork">
+                        <div class="accordion-body">
+                            Canada urgently needs: <strong>Healthcare professionals</strong> (nurses, doctors, caregivers), <strong>IT professionals</strong> (software developers, data analysts, cybersecurity), <strong>Skilled trades</strong> (electricians, plumbers, carpenters), <strong>Engineers</strong>, and <strong>Teachers</strong>. These occupations receive priority in Express Entry category-based draws and have streamlined LMIA processes. Nurses from Sri Lanka are particularly in demand with expedited pathways.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Family Sponsorship -->
+        <div class="faq-category reveal" data-category="family">
+            <h3 class="faq-category-title"><i class="bi bi-heart"></i> Family Sponsorship</h3>
+            <div class="accordion" id="faqFamily">
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+                            <i class="bi bi-question-circle-fill me-2"></i> Who can I sponsor to come to Canada?
+                        </button>
+                    </h2>
+                    <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqFamily">
+                        <div class="accordion-body">
+                            As a Canadian citizen or permanent resident, you can sponsor: <strong>Spouse or common-law partner</strong>, <strong>Dependent children</strong> (under 22 years old), <strong>Parents and grandparents</strong> (through PGP or Super Visa), and in some cases <strong>Orphaned relatives</strong> under 18. You must meet minimum income requirements and sign an undertaking to financially support the sponsored person for a specified period (3-20 years depending on relationship).
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                            <i class="bi bi-question-circle-fill me-2"></i> How long does spousal sponsorship take?
+                        </button>
+                    </h2>
+                    <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqFamily">
+                        <div class="accordion-body">
+                            <strong>Inland spousal sponsorship</strong> (spouse already in Canada) typically takes 12-14 months. <strong>Outland spousal sponsorship</strong> (spouse outside Canada) takes 12-16 months. Processing times vary by visa office. The sponsored spouse can apply for an <strong>Open Work Permit</strong> while the application is processed, allowing them to work in Canada during the waiting period.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Services -->
+        <div class="faq-category reveal" data-category="services">
+            <h3 class="faq-category-title"><i class="bi bi-shield-check"></i> Our Services</h3>
+            <div class="accordion" id="faqServices">
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">
+                            <i class="bi bi-question-circle-fill me-2"></i> What makes Gen-Ardent different from other consultants?
+                        </button>
+                    </h2>
+                    <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqServices">
+                        <div class="accordion-body">
+                            Gen-Ardent is <strong>ICCRC regulated</strong>, meaning our consultants are licensed and accountable to Canadian immigration authorities. We have a <strong>95% success rate</strong>, <strong>15+ years of experience</strong>, and <strong>offices in both Sri Lanka and Canada</strong> for seamless support. We offer personalized strategies, transparent pricing, and dedicated case managers. Unlike unauthorized agents, we provide legal representation and can handle appeals and judicial reviews.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">
+                            <i class="bi bi-question-circle-fill me-2"></i> What are your fees?
+                        </button>
+                    </h2>
+                    <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqServices">
+                        <div class="accordion-body">
+                            Our fees vary by service complexity. <strong>Initial consultations are FREE</strong>. Express Entry full service starts from LKR 150,000. Study permit assistance from LKR 75,000. Work permit/LMIA from LKR 200,000. Family sponsorship from LKR 180,000. We provide detailed fee breakdowns during consultation with no hidden charges. Payment plans are available for qualifying clients.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="noResults" class="no-results d-none">
+            <i class="bi bi-search"></i>
+            <h4>No results found</h4>
+            <p>Try different keywords or <a href="contact.html">contact us</a> directly.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-card reveal text-center">
+            <div class="cta-content">
+                <h2 class="cta-title">Still Have Questions?</h2>
+                <p class="cta-desc mx-auto" style="max-width:600px;">Our team is ready to help. Book a free consultation or reach out directly.</p>
+                <a href="contact.html#consultation" class="btn btn-primary-custom mt-3">
+                    <i class="bi bi-calendar-check me-2"></i>Book Free Consultation
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><i class="bi bi-globe-americas me-2" style="color:var(--primary);"></i>Gen-Ardent Immigration</div>
+                <p class="footer-desc">Leading Canadian immigration consultancy based in Sri Lanka, serving clients globally with integrity and excellence since 2011.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="canada-immigration.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Canada Immigration</a></li>
+                    <li><a href="other-countries.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Other Countries</a></li>
+                    <li><a href="legal-services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Legal Services</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Company</h6>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>About Us</a></li>
+                    <li><a href="team.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Our Team</a></li>
+                    <li><a href="success-stories.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Success Stories</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="footer-title">Contact</h6>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Sri Lanka HQ</h6>
+                    <p>45 Galle Road, Kollupitiya, Colombo 03</p>
+                    <p><a href="tel:+94112345678" style="color:rgba(255,255,255,0.5);text-decoration:none;">+94 11 234 5678</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom row align-items-center">
+            <div class="col-md-6 small" style="color:rgba(255,255,255,0.4);">&copy; 2026 Gen-Ardent Immigration Inc.</div>
+            <div class="col-md-6 text-md-end small" style="color:rgba(255,255,255,0.4);">
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:16px;">Privacy</a>
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">Terms</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="trust-footer">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-3 text-center">
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ICCRC<br>Regulated</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ISO<br>9001:2015</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CAPIC<br>Member</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">SLAA<br>Accredited</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CCI<br>France</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">Secure<br>SSL</div></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="chatbot-widget">
+    <button class="chatbot-toggle" onclick="toggleChatbot()"><i class="bi bi-chat-dots-fill"></i></button>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header d-flex justify-content-between align-items-center">
+            <div><i class="bi bi-robot me-2"></i><strong>Gen-Ardent Assistant</strong></div>
+            <button class="btn btn-sm btn-link text-white" onclick="toggleChatbot()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotMessages">
+            <div class="chat-msg bot">
+                <div class="fw-bold mb-1" style="color:var(--primary);"><i class="bi bi-robot me-1"></i>Assistant</div>
+                Hello! How can I help you today?
+            </div>
+            <div class="mb-3">
+                <button class="quick-reply" onclick="sendQuickReply('visa process')">Visa Process</button>
+                <button class="quick-reply" onclick="sendQuickReply('study abroad')">Study Abroad</button>
+                <button class="quick-reply" onclick="sendQuickReply('consultation')">Consultation</button>
+                <button class="quick-reply" onclick="sendQuickReply('work visa')">Work Visa</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <form onsubmit="return handleChatbotSubmit(event)">
+                <div class="input-group">
+                    <input type="text" class="form-control chatbot-input" id="chatbotInput" placeholder="Type your question...">
+                    <button class="btn chatbot-send" type="submit"><i class="bi bi-send"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()"><i class="bi bi-chevron-double-up fs-6"></i>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+function searchFAQ() {
+    const query = document.getElementById('faqSearch').value.toLowerCase();
+    const items = document.querySelectorAll('.faq-item');
+    const categories = document.querySelectorAll('.faq-category');
+    let hasResults = false;
+
+    items.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        if (text.includes(query)) {
+            item.style.display = 'block';
+            hasResults = true;
+        } else {
+            item.style.display = 'none';
+        }
+    });
+
+    categories.forEach(cat => {
+        const visibleItems = cat.querySelectorAll('.faq-item[style="display: block;"], .faq-item:not([style])');
+        if (query === '' || visibleItems.length > 0) {
+            cat.style.display = 'block';
+        } else {
+            cat.style.display = 'none';
+        }
+    });
+
+    document.getElementById('noResults').classList.toggle('d-none', hasResults || query === '');
+}
+</script>
+</body>
+</html>

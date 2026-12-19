@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<head>
+<title>Success Stories | Gen-Ardent Immigration Inc</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+.page-header { 
+    background: var(--gradient-hero); 
+    padding: 120px 0 80px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.page-header::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image35.jpg') center/cover; 
+    opacity: 0.18; 
+}
+
+.page-header h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2rem, 5vw, 3.5rem); 
+    font-weight: 800; 
+    color: white; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.page-header p { 
+    color: rgba(255,255,255,0.7); 
+    font-size: 1.1rem; 
+    position: relative; 
+    z-index: 1; 
+    max-width: 600px; 
+}
+
+.breadcrumb-custom { 
+    background: transparent; 
+    padding: 0; 
+    margin-bottom: 20px; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.breadcrumb-custom a { 
+    color: rgba(255,255,255,0.6); 
+    text-decoration: none; 
+}
+
+.breadcrumb-custom a:hover { 
+    color: white; 
+}
+
+.breadcrumb-custom .active { 
+    color: var(--accent); 
+}
+
+.stories-section { 
+    padding: 80px 0; 
+}
+
+.story-card { 
+    background: var(--card-bg); 
+    border-radius: 20px; 
+    padding: 36px; 
+    border: 1px solid var(--card-border); 
+    transition: all 0.3s; 
+    height: 100%; 
+    position: relative; 
+}
+
+.story-card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: var(--shadow-medium); 
+}
+
+.story-quote { 
+    font-size: 2.4rem; 
+    color: var(--primary); 
+    opacity: .2; 
+    font-family: 'Playfair Display', serif; 
+    line-height: 1; 
+}
+
+.story-avatar { 
+    width: 56px; 
+    height: 56px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); 
+}
+
+.filter-pills { 
+    display: flex; 
+    gap: 10px; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    margin-bottom: 50px; 
+}
+
+.filter-pill { 
+    padding: 10px 22px; 
+    border-radius: 50px; 
+    border: 2px solid #e2e8f0; 
+    background: var(--card-bg); 
+    color: var(--gray); 
+    font-weight: 600; 
+    font-size: .85rem; 
+    cursor: pointer; 
+    transition: all .2s; 
+}
+
+.filter-pill.active, .filter-pill:hover { 
+    background: var(--gradient-primary); 
+    border-color: transparent; 
+    color: white; 
+}
+
+</style>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+        <div class="loader-maple">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L55 25 L75 15 L65 35 L85 30 L70 45 L90 50 L70 55 L85 70 L65 65 L75 85 L55 75 L50 95 L45 75 L25 85 L35 65 L15 70 L30 55 L10 50 L30 45 L15 30 L35 35 L25 15 L45 25 Z"/>
+            </svg>
+        </div>
+        <div class="loader-text">GEN-ARDENT</div>
+    </div>
+</div>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex align-items-center gap-4">
+                <a href="tel:+94112345678"><i class="bi bi-telephone-fill me-1"></i> +94 11 234 5678</a>
+                <a href="mailto:info@genardent.com"><i class="bi bi-envelope-fill me-1"></i> info@genardent.com</a>
+            </div>
+            <div class="col-md-6 text-md-end d-none d-md-block">
+                <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo/logo.png" class="brand-logo" width="60" height="auto">
+            Gen-Ardent
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="canada-immigration.html"><i class="bi bi-flag-fill me-2 text-danger"></i>Canada Immigration</a></li>
+                        <li><a class="dropdown-item" href="other-countries.html"><i class="bi bi-globe me-2 text-primary"></i>Other Countries</a></li>
+                        <li><a class="dropdown-item" href="legal-services.html"><i class="bi bi-shield-check me-2 text-success"></i>Legal Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link active" href="success-stories.html">Success Stories</a></li>
+                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="contact.html#consultation" class="btn btn-consult">Book Consultation</a>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <div class="nav-search" id="navSearch">
+                        <button type="button" class="nav-search-toggle" id="navSearchToggle" onclick="toggleNavSearch(event)" aria-label="Search" aria-expanded="false" title="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        <div class="nav-search-dropdown">
+                            <form class="nav-search-form" onsubmit="return submitNavSearch(event)">
+                                <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search the site..." autocomplete="off" aria-label="Search the site">
+                                <button type="submit" class="nav-search-submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+                            </form>
+                            <div class="nav-search-results" id="navSearchResults"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb" class="breadcrumb-custom">
+            <a href="index.html">Home</a> <span style="color:rgba(255,255,255,0.4);">/</span> <span class="active">Success Stories</span>
+        </nav>
+        <h1>Success Stories</h1>
+        <p>10,000+ real journeys. Real visas. Real new beginnings in Canada and beyond.</p>
+    </div>
+</section>
+
+<section class="stories-section">
+    <div class="container">
+        <div class="filter-pills reveal">
+            <button class="filter-pill active" data-filter="all">All Stories</button>
+            <button class="filter-pill" data-filter="canada">Canada</button>
+            <button class="filter-pill" data-filter="australia">Australia</button>
+            <button class="filter-pill" data-filter="uk">UK</button>
+            <button class="filter-pill" data-filter="family">Family</button>  </div>
+        <div class="row g-4">
+        
+            <!-- Canada -->
+            <div class="col-lg-4 col-md-6 reveal story-item" data-category="canada">
+                <div class="story-card">
+                    <div class="story-quote mb-2">&ldquo;</div>
+                    <p class="text-muted mb-4" style="min-height:110px;">Gen-Ardent made my Canadian student visa process
+                        seamless. From university selection to visa stamping, their team was with me every step. I'm now
+                        studying Computer Science at UBC!</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="assets/images/image36.jpg"
+                            class="story-avatar me-3" alt="Sanjay Kumar">
+                        <div>
+                            <div class="fw-bold">Sanjay Kumar</div>
+                            <div class="small text-muted">Study Permit — Vancouver, Canada</div>
+                            <div class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="badge" style="background:var(--gradient-primary);">Visa Approved</span>
+                </div>
+            </div>
+        
+            <!-- Canada -->
+            <div class="col-lg-4 col-md-6 reveal story-item" data-category="canada">
+                <div class="story-card">
+                    <div class="story-quote mb-2">&ldquo;</div>
+                    <p class="text-muted mb-4" style="min-height:110px;">After my nursing registration in Sri Lanka, I had no
+                        idea how to migrate. Gen-Ardent secured my LMIA and work permit in 4 months. Now I'm a Registered Nurse
+                        in Toronto.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="assets/images/image37.jpg"
+                            class="story-avatar me-3" alt="Priya Fernando">
+                        <div>
+                            <div class="fw-bold">Priya Fernando</div>
+                            <div class="small text-muted">Work Permit — Toronto, Canada</div>
+                            <div class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="badge" style="background:var(--gradient-primary);">LMIA Approved</span>
+                </div>
+            </div>
+        
+            <!-- Canada + Family -->
+            <div class="col-lg-4 col-md-6 reveal story-item" data-category="canada family">
+                <div class="story-card">
+                    <div class="story-quote mb-2">&ldquo;</div>
+                    <p class="text-muted mb-4" style="min-height:110px;">We sponsored my parents through the PGP program. The
+                        documentation was complex but Gen-Ardent's legal team handled everything. My parents received their COPR
+                        last month!</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="assets/images/image38.jpg"
+                            class="story-avatar me-3" alt="Raj & Sumitra Silva">
+                        <div>
+                            <div class="fw-bold">Raj &amp; Sumitra Silva</div>
+                            <div class="small text-muted">Family Sponsorship — Calgary, Canada</div>
+                            <div class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="badge" style="background:var(--gradient-primary);">PR Approved</span>
+                </div>
+            </div>
+        
+            <!-- Canada -->
+            <div class="col-lg-4 col-md-6 reveal story-item" data-category="canada">
+                <div class="story-card">
+                    <div class="story-quote mb-2">&ldquo;</div>
+                    <p class="text-muted mb-4" style="min-height:110px;">My CRS score wasn't competitive at first. Gen-Ardent
+                        helped me boost it through a provincial nomination. Six months later, I had my COPR in hand.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="assets/images/image39.jpg"
+                            class="story-avatar me-3" alt="Amara Mendis">
+                        <div>
+                            <div class="fw-bold">Amara Mendis</div>
+                            <div class="small text-muted">Express Entry — Ottawa, Canada</div>
+                            <div class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="badge" style="background:var(--gradient-primary);">PR Approved</span>
+                </div>
+            </div>
+        
+            <!-- Australia -->
+            <div class="col-lg-4 col-md-6 reveal story-item" data-category="australia">
+                <div class="story-card">
+                    <div class="story-quote mb-2">&ldquo;</div>
+                    <p class="text-muted mb-4" style="min-height:110px;">I wanted to explore Australia instead of Canada. The
+                        team adapted instantly and got my skilled worker visa approved within the expected timeframe.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="assets/images/image40.jpg"
+                            class="story-avatar me-3" alt="Dilshan Karunaratne">
+                        <div>
+                            <div class="fw-bold">Dilshan Karunaratne</div>
+                            <div class="small text-muted">Skilled Worker — Perth, Australia</div>
+                            <div class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="badge" style="background:var(--gradient-primary);">Visa Approved</span>
+                </div>
+            </div>
+        
+            <!-- UK -->
+            <div class="col-lg-4 col-md-6 reveal story-item" data-category="uk">
+                <div class="story-card">
+                    <div class="story-quote mb-2">&ldquo;</div>
+                    <p class="text-muted mb-4" style="min-height:110px;">Switching my dream from Canada to the UK felt risky,
+                        but Gen-Ardent's UK desk guided me through my student visa application flawlessly.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="assets/images/image41.jpg"
+                            class="story-avatar me-3" alt="Nimasha Thero">
+                        <div>
+                            <div class="fw-bold">Nimasha Thero</div>
+                            <div class="small text-muted">Study Permit — London, UK</div>
+                            <div class="text-warning small">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="badge" style="background:var(--gradient-primary);">Visa Approved</span>
+                </div>
+            </div>
+        
+        </div>        
+        <div class="text-center mt-5 reveal">
+            <a href="contact.html#consultation" class="btn btn-outline-custom">Start Your Own Story <i class="bi bi-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<section class="py-5" style="background:var(--gradient-hero);">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-6 col-md-3"><div class="fw-bold" style="font-family:'Playfair Display',serif;font-size:2.4rem;color:white;">15,000+</div><div class="text-white-50 small">Visas Processed</div></div>
+            <div class="col-6 col-md-3"><div class="fw-bold" style="font-family:'Playfair Display',serif;font-size:2.4rem;color:white;">95%</div><div class="text-white-50 small">Success Rate</div></div>
+            <div class="col-6 col-md-3"><div class="fw-bold" style="font-family:'Playfair Display',serif;font-size:2.4rem;color:white;">50+</div><div class="text-white-50 small">Partner Universities</div></div>
+            <div class="col-6 col-md-3"><div class="fw-bold" style="font-family:'Playfair Display',serif;font-size:2.4rem;color:white;">15+</div><div class="text-white-50 small">Years Experience</div></div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-card reveal">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Your Success Story Starts Here</h2>
+                <p class="cta-desc mx-auto" style="max-width:600px;">Book a free consultation with our ICCRC-regulated consultants and get a personalized immigration roadmap.</p>
+                <a href="contact.html#consultation" class="btn btn-primary-custom mt-3">
+                    <i class="bi bi-calendar-check me-2"></i>Book Free Consultation
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><i class="bi bi-globe-americas me-2" style="color:var(--primary);"></i>Gen-Ardent Immigration</div>
+                <p class="footer-desc">Leading Canadian immigration consultancy based in Sri Lanka, serving clients globally with integrity and excellence since 2011.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="canada-immigration.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Canada Immigration</a></li>
+                    <li><a href="other-countries.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Other Countries</a></li>
+                    <li><a href="legal-services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Legal Services</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Company</h6>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>About Us</a></li>
+                    <li><a href="team.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Our Team</a></li>
+                    <li><a href="success-stories.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Success Stories</a></li>
+                    <li><a href="news.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>News</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="footer-title">Contact</h6>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Sri Lanka HQ</h6>
+                    <p>45 Galle Road, Kollupitiya, Colombo 03</p>
+                    <p><a href="tel:+94112345678" style="color:rgba(255,255,255,0.5);text-decoration:none;">+94 11 234 5678</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom row align-items-center">
+            <div class="col-md-6 small" style="color:rgba(255,255,255,0.4);">&copy; 2026 Gen-Ardent Immigration Inc.</div>
+            <div class="col-md-6 text-md-end small" style="color:rgba(255,255,255,0.4);">
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:16px;">Privacy</a>
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">Terms</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="trust-footer">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-3 text-center">
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ICCRC<br>Regulated</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ISO<br>9001:2015</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CAPIC<br>Member</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">SLAA<br>Accredited</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CCI<br>France</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">Secure<br>SSL</div></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="chatbot-widget">
+    <button class="chatbot-toggle" onclick="toggleChatbot()"><i class="bi bi-chat-dots-fill"></i></button>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header d-flex justify-content-between align-items-center">
+            <div><i class="bi bi-robot me-2"></i><strong>Gen-Ardent Assistant</strong></div>
+            <button class="btn btn-sm btn-link text-white" onclick="toggleChatbot()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotMessages">
+            <div class="chat-msg bot">
+                <div class="fw-bold mb-1" style="color:var(--primary);"><i class="bi bi-robot me-1"></i>Assistant</div>
+                Hello! I am your immigration assistant. How can I help you with Canada immigration today?
+            </div>
+            <div class="mb-3">
+                <button class="quick-reply" onclick="sendQuickReply('visa process')">Visa Process</button>
+                <button class="quick-reply" onclick="sendQuickReply('study abroad')">Study Abroad</button>
+                <button class="quick-reply" onclick="sendQuickReply('consultation')">Consultation</button>
+                <button class="quick-reply" onclick="sendQuickReply('work visa')">Work Visa</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <form onsubmit="return handleChatbotSubmit(event)">
+                <div class="input-group">
+                    <input type="text" class="form-control chatbot-input" id="chatbotInput" placeholder="Type your question...">
+                    <button class="btn chatbot-send" type="submit"><i class="bi bi-send"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()"><i class="bi bi-chevron-double-up fs-6"></i>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+    
+    document.addEventListener("DOMContentLoaded", function () {
+    const filterButtons = document.querySelectorAll(".filter-pill");
+            const stories = document.querySelectorAll(".story-item");
+
+    filterButtons.forEach(button => {
+
+                button.addEventListener("click", function () {
+                    filterButtons.forEach(btn => {
+                        btn.classList.remove("active");
+                    });
+                    this.classList.add("active");
+                    const filter = this.dataset.filter;
+                    stories.forEach(story => {
+                        const categories = story.dataset.category;
+                        if (
+                            filter === "all" ||
+                            categories.includes(filter)
+                        ) {
+                            story.style.display = "";
+                        } else {
+                            story.style.display = "none";
+                        }
+                    });
+                });
+    });
+});
+</script>
+
+</body>
+</html>

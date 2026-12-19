@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<head>
+<title>News &amp; Updates | Gen-Ardent Immigration Inc</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+.page-header { 
+    background: var(--gradient-hero); 
+    padding: 120px 0 80px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.page-header::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image16.jpg') center/cover; 
+    opacity: 0.18; 
+}
+
+.page-header h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2rem, 5vw, 3.5rem); 
+    font-weight: 800; 
+    color: white; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.page-header p { 
+    color: rgba(255,255,255,0.7); 
+    font-size: 1.1rem; 
+    position: relative; 
+    z-index: 1; 
+    max-width: 600px; 
+}
+
+.breadcrumb-custom { 
+    background: transparent; 
+    padding: 0; 
+    margin-bottom: 20px; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.breadcrumb-custom a { 
+    color: rgba(255,255,255,0.6); 
+    text-decoration: none; 
+}
+
+.breadcrumb-custom a:hover { 
+    color: white; 
+}
+
+.breadcrumb-custom .active { 
+    color: var(--accent); 
+}
+
+.news-section { 
+    padding: 80px 0; 
+}
+
+.news-card { 
+    background: var(--card-bg); 
+    border-radius: 20px; 
+    overflow: hidden; 
+    border: 1px solid var(--card-border); 
+    transition: all 0.3s; 
+    height: 100%; 
+}
+
+.news-card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: var(--shadow-medium); 
+}
+
+.news-img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+
+.news-body { 
+    padding: 26px; 
+}
+
+.news-date { 
+    font-size: .78rem; 
+    color: var(--gray); 
+    font-weight: 600; 
+    letter-spacing: 1px; 
+    text-transform: uppercase; 
+}
+
+.news-link { 
+    color: var(--primary); 
+    font-weight: 700; 
+    font-size: .88rem; 
+    text-decoration: none; 
+}
+
+.news-link:hover { 
+    color: var(--primary-dark); 
+}
+
+.featured-news { 
+    background: var(--gradient-hero); 
+    border-radius: 24px; 
+    overflow: hidden; 
+    color: white; 
+}
+
+.featured-news img { 
+    width: 100%; 
+    height: 320px; 
+    object-fit: cover; 
+    opacity: .35; 
+}
+
+</style>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+        <div class="loader-maple">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L55 25 L75 15 L65 35 L85 30 L70 45 L90 50 L70 55 L85 70 L65 65 L75 85 L55 75 L50 95 L45 75 L25 85 L35 65 L15 70 L30 55 L10 50 L30 45 L15 30 L35 35 L25 15 L45 25 Z"/>
+            </svg>
+        </div>
+        <div class="loader-text">GEN-ARDENT</div>
+    </div>
+</div>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex align-items-center gap-4">
+                <a href="tel:+94112345678"><i class="bi bi-telephone-fill me-1"></i> +94 11 234 5678</a>
+                <a href="mailto:info@genardent.com"><i class="bi bi-envelope-fill me-1"></i> info@genardent.com</a>
+            </div>
+            <div class="col-md-6 text-md-end d-none d-md-block">
+                <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo/logo.png" class="brand-logo" width="60" height="auto">
+            Gen-Ardent
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="canada-immigration.html"><i class="bi bi-flag-fill me-2 text-danger"></i>Canada Immigration</a></li>
+                        <li><a class="dropdown-item" href="other-countries.html"><i class="bi bi-globe me-2 text-primary"></i>Other Countries</a></li>
+                        <li><a class="dropdown-item" href="legal-services.html"><i class="bi bi-shield-check me-2 text-success"></i>Legal Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="success-stories.html">Success Stories</a></li>
+                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                <li class="nav-item"><a class="nav-link active" href="news.html">News</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="contact.html#consultation" class="btn btn-consult">Book Consultation</a>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <div class="nav-search" id="navSearch">
+                        <button type="button" class="nav-search-toggle" id="navSearchToggle" onclick="toggleNavSearch(event)" aria-label="Search" aria-expanded="false" title="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        <div class="nav-search-dropdown">
+                            <form class="nav-search-form" onsubmit="return submitNavSearch(event)">
+                                <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search the site..." autocomplete="off" aria-label="Search the site">
+                                <button type="submit" class="nav-search-submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+                            </form>
+                            <div class="nav-search-results" id="navSearchResults"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb" class="breadcrumb-custom">
+            <a href="index.html">Home</a> <span style="color:rgba(255,255,255,0.4);">/</span> <span class="active">News</span>
+        </nav>
+        <h1>News &amp; Updates</h1>
+        <p>Stay current with the latest immigration policy changes, scholarships, and events.</p>
+    </div>
+</section>
+
+<!-- FEATURED -->
+<section class="news-section">
+    <div class="container">
+        <div class="featured-news reveal mb-5">
+            <div class="row g-0 align-items-center">
+                <div class="col-lg-6 position-relative">
+                    <img src="assets/images/image17.jpg" alt="Canada immigration update">
+                </div>
+                <div class="col-lg-6 p-5">
+                    <span class="badge mb-3" style="background:var(--gradient-accent);">BREAKING</span>
+                    <h2 class="fw-bold mb-3" style="font-family:'Playfair Display',serif;">IRCC Raises Express Entry CRS Cut-Off for Healthcare Workers</h2>
+                    <p class="text-white-50 mb-4">Canada's latest Express Entry draw prioritizes healthcare occupations with a lower CRS threshold, opening new opportunities for nurses and care professionals.</p>
+                    <a href="#" class="btn btn-primary-custom">Read Full Story <i class="bi bi-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-heading reveal">
+            <div class="section-label">Latest</div>
+            <h2 class="section-title">News &amp; Announcements</h2>
+        </div>
+        <div class="row g-4">
+            
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <img src="assets/images/image18.jpg" class="news-img" alt="IRCC Raises Express Entry CRS Cut-Off for Healthcare Workers">
+                    <div class="news-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="news-date">June 18, 2026</span>
+                            <span class="badge" style="background:var(--gradient-accent);">POLICY</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">IRCC Raises Express Entry CRS Cut-Off for Healthcare Workers</h5>
+                        <p class="text-muted small mb-3">Canada's latest Express Entry draw prioritizes healthcare occupations with a lower CRS threshold.</p>
+                        <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <img src="assets/images/image19.jpg" class="news-img" alt="2026 Scholarship Programs Now Open for Sri Lankan Students">
+                    <div class="news-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="news-date">June 10, 2026</span>
+                            <span class="badge" style="background:var(--gradient-accent);">SCHOLARSHIP</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">2026 Scholarship Programs Now Open for Sri Lankan Students</h5>
+                        <p class="text-muted small mb-3">Up to 50% tuition waivers at top Canadian universities. Applications close July 31, 2026.</p>
+                        <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <img src="assets/images/image20.jpg" class="news-img" alt="Gen-Ardent Hosts Free Canada Immigration Seminar in Colombo">
+                    <div class="news-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="news-date">June 2, 2026</span>
+                            <span class="badge" style="background:var(--gradient-accent);">EVENT</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">Gen-Ardent Hosts Free Canada Immigration Seminar in Colombo</h5>
+                        <p class="text-muted small mb-3">Join our ICCRC consultants for a live Q&amp;A on Express Entry and PNP pathways.</p>
+                        <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <img src="assets/images/image21.jpg" class="news-img" alt="New LMIA Streamlining for Nurses and Skilled Trades">
+                    <div class="news-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="news-date">May 22, 2026</span>
+                            <span class="badge" style="background:var(--gradient-accent);">POLICY</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">New LMIA Streamlining for Nurses and Skilled Trades</h5>
+                        <p class="text-muted small mb-3">Canada accelerates work permit processing for in-demand healthcare and trades occupations.</p>
+                        <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <img src="assets/images/image22.jpg" class="news-img" alt="Parent &amp; Grandparent Sponsorship Intake Opens August 2026">
+                    <div class="news-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="news-date">May 14, 2026</span>
+                            <span class="badge" style="background:var(--gradient-accent);">FAMILY</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">Parent &amp; Grandparent Sponsorship Intake Opens August 2026</h5>
+                        <p class="text-muted small mb-3">IRCC announces the next PGP lottery intake window — here's how to prepare your profile.</p>
+                        <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <img src="assets/images/image23.jpg" class="news-img" alt="Provincial Nominee Programs: What Changed in 2026">
+                    <div class="news-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="news-date">May 5, 2026</span>
+                            <span class="badge" style="background:var(--gradient-accent);">UPDATE</span>
+                        </div>
+                        <h5 class="fw-bold mb-2">Provincial Nominee Programs: What Changed in 2026</h5>
+                        <p class="text-muted small mb-3">A breakdown of the latest PNP stream updates across Ontario, BC, and Alberta.</p>
+                        <a href="#" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FREE & QUICK VISA PROMOTIONS -->
+<section id="visapromos" class="py-5" style="background:linear-gradient(135deg,#0f172a 0%,#1a3a5c 100%);position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:url('assets/images/image10.jpg') center/cover;opacity:0.07;"></div>
+    <div class="container position-relative">
+        <div class="text-center mb-5 reveal">
+            <span class="badge mb-2" style="background:linear-gradient(135deg,#f4a261,#e76f51);font-size:0.8rem;padding:8px 18px;border-radius:50px;">🎉 LIMITED TIME OFFERS</span>
+            <h2 class="fw-bold text-white mt-2" style="font-family:'Playfair Display',serif;">Free & Quick Visa Country Promotions</h2>
+            <p style="color:rgba(255,255,255,0.6);max-width:580px;margin:0 auto;">Several countries are currently offering free-of-charge visas and fast-track entry. Contact us to find out if you qualify.</p>
+        </div>
+        <div class="row g-4">
+            <!-- Free Visa Cards -->
+            <div class="col-md-4 reveal">
+                <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:28px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span style="font-size:2rem;">🇦🇪</span>
+                        <div>
+                            <span class="badge bg-success mb-1">FREE VISA</span>
+                            <h5 class="fw-bold text-white mb-0">UAE — Dubai Visit Visa</h5>
+                        </div>
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;line-height:1.7;">Sri Lankan passport holders with a valid Schengen, US, or UK visa qualify for a free-on-arrival visit permit for up to 14 days.</p>
+                    <ul style="list-style:none;padding:0;margin:0 0 16px;" class="small">
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>No application fee</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>Valid 14 days</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>Qualifying visa needed</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:8px 20px;font-weight:600;">Enquire Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:28px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span style="font-size:2rem;">🇸🇬</span>
+                        <div>
+                            <span class="badge bg-success mb-1">FREE VISA</span>
+                            <h5 class="fw-bold text-white mb-0">Singapore — E-Visit Visa</h5>
+                        </div>
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;line-height:1.7;">Sri Lankan nationals can apply for a complimentary 30-day e-visit visa through Gen-Ardent's fast processing channel.</p>
+                    <ul style="list-style:none;padding:0;margin:0 0 16px;" class="small">
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>Zero government fee</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>30-day single entry</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>Online application</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:8px 20px;font-weight:600;">Enquire Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:28px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span style="font-size:2rem;">🇲🇻</span>
+                        <div>
+                            <span class="badge bg-success mb-1">FREE VISA</span>
+                            <h5 class="fw-bold text-white mb-0">Maldives — On-Arrival</h5>
+                        </div>
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;line-height:1.7;">Free 30-day on-arrival visa for all Sri Lankan nationals. No prior approval needed — just show up with your passport and onward ticket.</p>
+                    <ul style="list-style:none;padding:0;margin:0 0 16px;" class="small">
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>No visa required</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>30 days on arrival</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-check-circle-fill text-success me-2"></i>Extendable on request</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:8px 20px;font-weight:600;">Enquire Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+            <!-- Quick Visa Cards -->
+            <div class="col-md-4 reveal" style="transition-delay:0.3s;">
+                <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(12px);border:2px solid rgba(244,162,97,0.4);border-radius:20px;padding:28px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span style="font-size:2rem;">🇹🇷</span>
+                        <div>
+                            <span class="badge mb-1" style="background:linear-gradient(135deg,#f4a261,#e76f51);">⚡ QUICK VISA</span>
+                            <h5 class="fw-bold text-white mb-0">Turkey — e-Visa in 24hrs</h5>
+                        </div>
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;line-height:1.7;">Turkish e-Visa for Sri Lankans processed within 24 hours. Multiple entry option available for frequent travellers.</p>
+                    <ul style="list-style:none;padding:0;margin:0 0 16px;" class="small">
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>24-hour processing</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>90 days stay</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>Multiple entry option</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:8px 20px;font-weight:600;">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.4s;">
+                <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(12px);border:2px solid rgba(244,162,97,0.4);border-radius:20px;padding:28px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span style="font-size:2rem;">🇯🇴</span>
+                        <div>
+                            <span class="badge mb-1" style="background:linear-gradient(135deg,#f4a261,#e76f51);">⚡ QUICK VISA</span>
+                            <h5 class="fw-bold text-white mb-0">Jordan — Visa on Arrival</h5>
+                        </div>
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;line-height:1.7;">Sri Lankans can obtain a Jordan tourist visa on arrival at Queen Alia Airport. Ideal for pilgrimage and leisure travellers.</p>
+                    <ul style="list-style:none;padding:0;margin:0 0 16px;" class="small">
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>On-arrival approval</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>30-day stay</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>Minimal documents</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:8px 20px;font-weight:600;">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.5s;">
+                <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(12px);border:2px solid rgba(244,162,97,0.4);border-radius:20px;padding:28px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span style="font-size:2rem;">🇰🇭</span>
+                        <div>
+                            <span class="badge mb-1" style="background:linear-gradient(135deg,#f4a261,#e76f51);">⚡ QUICK VISA</span>
+                            <h5 class="fw-bold text-white mb-0">Cambodia — e-Visa 3 Days</h5>
+                        </div>
+                    </div>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;line-height:1.7;">Cambodia e-Visa approved in as little as 3 business days. Great entry point to Southeast Asia travel circuits.</p>
+                    <ul style="list-style:none;padding:0;margin:0 0 16px;" class="small">
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>3-day processing</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>30-day stay</li>
+                        <li style="color:rgba(255,255,255,0.55);padding:4px 0;"><i class="bi bi-lightning-fill text-warning me-2"></i>Fully online</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:8px 20px;font-weight:600;">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-4 small" style="color:rgba(255,255,255,0.35);">* Visa policies are subject to change. Contact our team for the most current requirements and eligibility confirmation.</p>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="py-5" style="background:var(--light);">
+    <div class="container">
+        <div class="row justify-content-center text-center">
+            <div class="col-lg-6 reveal">
+                <i class="bi bi-envelope-open fs-1 mb-3" style="color:var(--primary);"></i>
+                <h3 class="fw-bold mb-3" style="font-family:'Playfair Display',serif;">Subscribe to Visa Updates</h3>
+                <p class="text-muted mb-4">Get the latest immigration news, policy changes, and scholarship alerts delivered to your inbox.</p>
+                <form id="newsletterForm" onsubmit="return handleNewsletter(event)">
+                    <div class="input-group mb-3 shadow-sm" style="border-radius:50px;overflow:hidden;">
+                        <input type="email" class="form-control form-control-lg border-0 ps-4" style="background:var(--input-bg);color:var(--dark);" placeholder="Enter your email address" required id="newsletterEmail">
+                        <button class="btn px-4 fw-bold text-white" style="background:var(--gradient-primary);" type="submit">Subscribe</button>
+                    </div>
+                    <div id="newsletterSuccess" class="alert alert-success mt-3 d-none rounded-4">
+                        <i class="bi bi-check-circle-fill me-2"></i>Thank you for subscribing! Check your inbox for confirmation.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-card reveal">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Don't Miss the Next Big Update</h2>
+                <p class="cta-desc mx-auto" style="max-width:600px;">Book a free consultation and find out how the latest immigration changes affect your application.</p>
+                <a href="contact.html#consultation" class="btn btn-primary-custom mt-3">
+                    <i class="bi bi-calendar-check me-2"></i>Book Free Consultation
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><i class="bi bi-globe-americas me-2" style="color:var(--primary);"></i>Gen-Ardent Immigration</div>
+                <p class="footer-desc">Leading Canadian immigration consultancy based in Sri Lanka, serving clients globally with integrity and excellence since 2011.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="canada-immigration.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Canada Immigration</a></li>
+                    <li><a href="other-countries.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Other Countries</a></li>
+                    <li><a href="legal-services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Legal Services</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Company</h6>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>About Us</a></li>
+                    <li><a href="team.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Our Team</a></li>
+                    <li><a href="success-stories.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Success Stories</a></li>
+                    <li><a href="news.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>News</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="footer-title">Contact</h6>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Sri Lanka HQ</h6>
+                    <p>45 Galle Road, Kollupitiya, Colombo 03</p>
+                    <p><a href="tel:+94112345678" style="color:rgba(255,255,255,0.5);text-decoration:none;">+94 11 234 5678</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom row align-items-center">
+            <div class="col-md-6 small" style="color:rgba(255,255,255,0.4);">&copy; 2026 Gen-Ardent Immigration Inc.</div>
+            <div class="col-md-6 text-md-end small" style="color:rgba(255,255,255,0.4);">
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:16px;">Privacy</a>
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">Terms</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="trust-footer">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-3 text-center">
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ICCRC<br>Regulated</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ISO<br>9001:2015</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CAPIC<br>Member</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">SLAA<br>Accredited</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CCI<br>France</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">Secure<br>SSL</div></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="chatbot-widget">
+    <button class="chatbot-toggle" onclick="toggleChatbot()"><i class="bi bi-chat-dots-fill"></i></button>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header d-flex justify-content-between align-items-center">
+            <div><i class="bi bi-robot me-2"></i><strong>Gen-Ardent Assistant</strong></div>
+            <button class="btn btn-sm btn-link text-white" onclick="toggleChatbot()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotMessages">
+            <div class="chat-msg bot">
+                <div class="fw-bold mb-1" style="color:var(--primary);"><i class="bi bi-robot me-1"></i>Assistant</div>
+                Hello! I am your immigration assistant. How can I help you with Canada immigration today?
+            </div>
+            <div class="mb-3">
+                <button class="quick-reply" onclick="sendQuickReply('visa process')">Visa Process</button>
+                <button class="quick-reply" onclick="sendQuickReply('study abroad')">Study Abroad</button>
+                <button class="quick-reply" onclick="sendQuickReply('consultation')">Consultation</button>
+                <button class="quick-reply" onclick="sendQuickReply('work visa')">Work Visa</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <form onsubmit="return handleChatbotSubmit(event)">
+                <div class="input-group">
+                    <input type="text" class="form-control chatbot-input" id="chatbotInput" placeholder="Type your question...">
+                    <button class="btn chatbot-send" type="submit"><i class="bi bi-send"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()"><i class="bi bi-chevron-double-up fs-6"></i>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

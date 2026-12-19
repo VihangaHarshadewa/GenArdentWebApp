@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<head>
+<title>Contact Us | Gen-Ardent Immigration Inc - Sri Lanka & Canada</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+.page-header { 
+    background: var(--gradient-hero); 
+    padding: 120px 0 80px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.page-header::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image07.jpg') center/cover; 
+    opacity: 0.1; 
+}
+
+.page-header h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2rem, 5vw, 3.5rem); 
+    font-weight: 800; 
+    color: white; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.page-header p { 
+    color: rgba(255,255,255,0.7); 
+    font-size: 1.1rem; 
+    position: relative; 
+    z-index: 1; 
+    max-width: 600px; 
+}
+
+.contact-section { 
+    padding: 80px 0; 
+}
+
+.contact-card { 
+    background: var(--card-bg); 
+    border-radius: 24px; 
+    padding: 40px; 
+    border: 1px solid var(--card-border);
+    box-shadow: var(--shadow-soft); 
+    height: 100%; 
+    transition: all 0.3s; 
+}
+
+.contact-card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: var(--shadow-medium); 
+}
+
+.contact-icon { 
+    width: 60px; 
+    height: 60px; 
+    background: var(--gradient-primary); 
+    border-radius: 16px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    font-size: 1.5rem; 
+    margin-bottom: 20px; 
+}
+
+.contact-card h5 { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 700; 
+    margin-bottom: 8px; 
+}
+
+.contact-card p { 
+    color: var(--gray); 
+    font-size: 0.9rem; 
+    margin-bottom: 4px; 
+}
+
+.contact-card a { 
+    color: var(--primary); 
+    text-decoration: none; 
+    font-weight: 500; 
+}
+
+.contact-card a:hover { 
+    text-decoration: underline; 
+}
+
+.map-card { 
+    background: var(--card-bg); 
+    border-radius: 24px; 
+    overflow: hidden; 
+    box-shadow: var(--shadow-soft); 
+    height: 100%; 
+}
+
+.map-header { 
+    padding: 24px; 
+    border-bottom: 1px solid var(--card-border); 
+}
+
+.map-body { 
+    height: 300px; 
+    background: var(--page-bg-alt); 
+}
+
+.map-body iframe { 
+    width: 100%; 
+    height: 100%; 
+    border: 0; 
+}
+
+.form-card { 
+    background: var(--card-bg); 
+    border-radius: 24px; 
+    padding: 40px; 
+    box-shadow: var(--shadow-medium); 
+    border: 1px solid var(--card-border); 
+}
+
+.form-control-custom { 
+    border: 2px solid var(--input-border); 
+    border-radius: 14px; 
+    padding: 14px 18px; 
+    font-size: 0.95rem; 
+    transition: all 0.3s; 
+    background: var(--input-bg); 
+    color: var(--dark); 
+}
+
+.form-control-custom:focus { 
+    border-color: var(--primary); 
+    box-shadow: 0 0 0 4px rgba(196,30,58,0.1); 
+}
+
+.consultation-times { 
+    background: var(--page-bg-alt); 
+    border: 1px solid var(--card-border); 
+    border-radius: 16px; 
+    padding: 24px; 
+}
+
+.consultation-times h5 { 
+    color: var(--dark); 
+}
+
+.time-slot { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 12px 0; 
+    border-bottom: 1px solid var(--card-border); 
+    color: var(--dark); 
+}
+
+.time-slot span:first-child { 
+    color: var(--gray); 
+}
+
+.time-slot:last-child { 
+    border-bottom: none; 
+}
+
+/* Right column sidebar: hours + direct call, sized naturally instead of
+   stretching to match the much taller form card on the left. */
+.contact-sidebar { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 24px; 
+}
+
+.direct-call-card {
+    background: var(--gradient-hero);
+    border-radius: 20px;
+    padding: 32px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.direct-call-card::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 160px; height: 160px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+}
+
+.direct-call-card .dc-icon {
+    width: 52px; height: 52px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; margin-bottom: 18px;
+    position: relative; z-index: 1;
+}
+
+.direct-call-card h5 { 
+    font-weight: 700; 
+    margin-bottom: 6px; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.direct-call-card p { 
+    color: rgba(255,255,255,0.65); 
+    font-size: 0.9rem; 
+    margin-bottom: 16px; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.direct-call-card .dc-number { 
+    font-size: 1.6rem; 
+    font-weight: 800; 
+    color: white; 
+    text-decoration: none; 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 10px; 
+    position: relative; 
+    z-index: 1; 
+    transition: gap 0.25s; 
+}
+
+.direct-call-card .dc-number:hover { 
+    gap: 14px; 
+    color: var(--accent); 
+}
+
+.direct-call-card .dc-note { 
+    font-size: 0.8rem; 
+    color: rgba(255,255,255,0.5);
+    margin-top: 14px; 
+    margin-bottom: 0; 
+    position: relative;
+    z-index: 1; 
+}
+
+/* Quick lead-capture strip: minimal, text-first, single-line form */
+.quick-capture {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+    padding: 36px 40px;
+    box-shadow: var(--shadow-soft);
+}
+.quick-capture-label { 
+    color: var(--primary); 
+    font-weight: 700; 
+    font-size: 0.78rem; 
+    letter-spacing: 2px; 
+    text-transform: uppercase; 
+    margin-bottom: 8px; 
+}
+
+.quick-capture h4 { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 700; 
+    color: var(--dark);
+    margin-bottom: 4px; 
+}
+
+.quick-capture p { 
+    color: var(--gray); 
+    font-size: 0.92rem; 
+    margin-bottom: 0; 
+}
+
+.quick-capture-form { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 12px; 
+    margin-top: 22px;
+}
+
+.quick-capture-form input {
+    flex: 1 1 180px;
+    border: 2px solid var(--input-border);
+    background: var(--input-bg);
+    color: var(--dark);
+    border-radius: 14px;
+    padding: 13px 18px;
+    font-size: 0.92rem;
+    transition: all 0.3s;
+}
+
+.quick-capture-form input:focus { 
+    outline: none; 
+    border-color: var(--primary); 
+    box-shadow: 0 0 0 4px rgba(196,30,58,0.1); 
+}
+
+.quick-capture-form input.is-invalid { 
+    border-color: #dc3545; 
+}
+
+.quick-capture-form button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+.quick-capture-success { 
+    display: flex; 
+    align-items: center;
+    gap: 10px; 
+    color: var(--success); 
+    font-weight: 600; 
+    font-size: 0.92rem; 
+    margin-top: 16px; 
+}
+
+</style>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+        <div class="loader-maple">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L55 25 L75 15 L65 35 L85 30 L70 45 L90 50 L70 55 L85 70 L65 65 L75 85 L55 75 L50 95 L45 75 L25 85 L35 65 L15 70 L30 55 L10 50 L30 45 L15 30 L35 35 L25 15 L45 25 Z"/>
+            </svg>
+        </div>
+        <div class="loader-text">GEN-ARDENT</div>
+    </div>
+</div>
+
+<div class="top-bar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex align-items-center gap-4">
+                <a href="tel:+94112345678"><i class="bi bi-telephone-fill me-1"></i> +94 11 234 5678</a>
+                <a href="mailto:info@genardent.com"><i class="bi bi-envelope-fill me-1"></i> info@genardent.com</a>
+            </div>
+            <div class="col-md-6 text-md-end d-none d-md-block">
+                <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo/logo.png" class="brand-logo" width="60" height="auto">
+            Gen-Ardent
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="canada-immigration.html"><i class="bi bi-flag-fill me-2 text-danger"></i>Canada Immigration</a></li>
+                        <li><a class="dropdown-item" href="other-countries.html"><i class="bi bi-globe me-2 text-primary"></i>Other Countries</a></li>
+                        <li><a class="dropdown-item" href="legal-services.html"><i class="bi bi-shield-check me-2 text-success"></i>Legal Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="success-stories.html">Success Stories</a></li>
+                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="#consultation" class="btn btn-consult">Book Consultation</a>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <div class="nav-search" id="navSearch">
+                        <button type="button" class="nav-search-toggle" id="navSearchToggle" onclick="toggleNavSearch(event)" aria-label="Search" aria-expanded="false" title="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        <div class="nav-search-dropdown">
+                            <form class="nav-search-form" onsubmit="return submitNavSearch(event)">
+                                <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search the site..." autocomplete="off" aria-label="Search the site">
+                                <button type="submit" class="nav-search-submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+                            </form>
+                            <div class="nav-search-results" id="navSearchResults"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>Reach out to our team across Sri Lanka and Canada. We are here to guide you every step of the way.</p>
+    </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section class="contact-section">
+    <div class="container">
+        <div class="row g-4 mb-5">
+            <div class="col-md-4 reveal">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                    <h5>Sri Lanka HQ</h5>
+                    <p>45 Galle Road, Kollupitiya</p>
+                    <p>Colombo 03, Sri Lanka</p>
+                    <a href="tel:+94112345678"><i class="bi bi-telephone me-1"></i>+94 11 234 5678</a><br>
+                    <a href="mailto:colombo@genardent.com"><i class="bi bi-envelope me-1"></i>colombo@genardent.com</a>
+                    <div class="mt-3">
+                        <span class="badge bg-success"><i class="bi bi-clock me-1"></i>Mon-Sat: 9AM-6PM</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div class="contact-card">
+                    <div class="contact-icon" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);"><i class="bi bi-geo-alt-fill"></i></div>
+                    <h5>Galle Branch</h5>
+                    <p>12 Wakwella Road</p>
+                    <p>Galle, Sri Lanka</p>
+                    <a href="tel:+94912233445"><i class="bi bi-telephone me-1"></i>+94 91 223 3445</a><br>
+                    <a href="mailto:galle@genardent.com"><i class="bi bi-envelope me-1"></i>galle@genardent.com</a>
+                    <div class="mt-3">
+                        <span class="badge bg-success"><i class="bi bi-clock me-1"></i>Mon-Sat: 9AM-5PM</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div class="contact-card">
+                    <div class="contact-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="bi bi-geo-alt-fill"></i></div>
+                    <h5>Canada Office</h5>
+                    <p>Suite 400, 5121 Sackville St</p>
+                    <p>Halifax, NS, Canada</p>
+                    <a href="tel:+19024234567"><i class="bi bi-telephone me-1"></i>+1 (902) 423 4567</a><br>
+                    <a href="mailto:halifax@genardent.com"><i class="bi bi-envelope me-1"></i>halifax@genardent.com</a>
+                    <div class="mt-3">
+                        <span class="badge bg-success"><i class="bi bi-clock me-1"></i>Mon-Fri: 9AM-5PM AST</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAPS -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4 reveal">
+                <div class="map-card">
+                    <div class="map-header">
+                        <h6 class="fw-bold mb-0"><i class="bi bi-geo-alt-fill me-2 text-danger"></i>Colombo Office</h6>
+                    </div>
+                    <div class="map-body">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.0!2d79.8612!3d6.9271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTUnMzcuNiJOIDc5wrA1MSc0MC4zIkU!5e0!3m2!1sen!2slk!4v1" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div class="map-card">
+                    <div class="map-header">
+                        <h6 class="fw-bold mb-0"><i class="bi bi-geo-alt-fill me-2 text-primary"></i>Galle Office</h6>
+                    </div>
+                    <div class="map-body">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.0!2d80.2210!3d6.0320!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMDEnNTUuMiJOIDgwwrAxMycxNS42IkU!5e0!3m2!1sen!2slk!4v1" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div class="map-card">
+                    <div class="map-header">
+                        <h6 class="fw-bold mb-0"><i class="bi bi-geo-alt-fill me-2 text-warning"></i>Halifax Office</h6>
+                    </div>
+                    <div class="map-body">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.0!2d-63.5752!3d44.6488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDM4JzU1LjciTiA2M8KwMzQnMzAuNyJX!5e0!3m2!1sen!2sca!4v1" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONSULTATION BOOKING -->
+        <div class="row g-5" id="consultation">
+            <div class="col-lg-7 reveal">
+                <div class="form-card">
+                    <h3 class="fw-bold mb-4" style="font-family:'Playfair Display',serif;"><i class="bi bi-calendar-check-fill me-2 text-primary"></i>Book a Free Consultation</h3>
+                    <p class="text-muted mb-4">Fill in your details and our team will contact you within 24 hours to schedule your consultation.</p>
+                    <form id="consultationForm" onsubmit="return bookConsultation(event)">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">First Name *</label>
+                                <input type="text" class="form-control form-control-custom" required placeholder="John">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Last Name *</label>
+                                <input type="text" class="form-control form-control-custom" required placeholder="Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Email *</label>
+                                <input type="email" class="form-control form-control-custom" required placeholder="john@example.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Phone *</label>
+                                <input type="tel" class="form-control form-control-custom" required placeholder="+94 71 234 5678">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Preferred Office *</label>
+                                <select class="form-control form-control-custom" required>
+                                    <option value="">Select office</option>
+                                    <option>Colombo HQ</option>
+                                    <option>Galle Branch</option>
+                                    <option>Online (Video Call)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Service Interest *</label>
+                                <select class="form-control form-control-custom" required>
+                                    <option value="">Select service</option>
+                                    <option>Express Entry</option>
+                                    <option>Study Permit</option>
+                                    <option>Work Permit</option>
+                                    <option>Family Sponsorship</option>
+                                    <option>Legal Services</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Preferred Date</label>
+                                <input type="date" class="form-control form-control-custom">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Preferred Time</label>
+                                <select class="form-control form-control-custom">
+                                    <option>Morning (9AM-12PM)</option>
+                                    <option>Afternoon (12PM-3PM)</option>
+                                    <option>Evening (3PM-6PM)</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">Message</label>
+                                <textarea class="form-control form-control-custom" rows="3" placeholder="Tell us about your immigration goals..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" required id="consent">
+                                    <label class="form-check-label" for="consent">I consent to Gen-Ardent contacting me regarding my inquiry.</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-custom w-100">
+                                    <i class="bi bi-calendar-check me-2"></i>Book Consultation
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="consultationSuccess" class="alert alert-success mt-3 rounded-4 d-none">
+                        <i class="bi bi-check-circle-fill me-2"></i>Thank you! We will contact you within 24 hours to confirm your appointment.
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5 reveal" style="transition-delay:0.2s;">
+                <div class="contact-sidebar">
+                    <div class="consultation-times">
+                        <h5 class="fw-bold mb-3"><i class="bi bi-clock-fill me-2 text-primary"></i>Consultation Hours</h5>
+                        <div class="time-slot">
+                            <span>Monday - Friday</span>
+                            <span class="fw-semibold">9:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="time-slot">
+                            <span>Saturday</span>
+                            <span class="fw-semibold">9:00 AM - 2:00 PM</span>
+                        </div>
+                        <div class="time-slot">
+                            <span>Sunday</span>
+                            <span class="fw-semibold text-danger">Closed</span>
+                        </div>
+                    </div>
+                    <div class="direct-call-card">
+                        <div class="dc-icon"><i class="bi bi-telephone-fill"></i></div>
+                        <h5>Call Us Directly</h5>
+                        <p>For urgent inquiries, call our hotline:</p>
+                        <a href="tel:+94112345678" class="dc-number"><i class="bi bi-arrow-up-right-circle-fill"></i>+94 11 234 5678</a>
+                        <p class="dc-note">Available during business hours, Mon&ndash;Sat</p>
+                    </div>
+                    <div class="quick-capture">
+                        <div class="quick-capture-label">Not ready to call?</div>
+                        <h4>Leave your number</h4>
+                        <p>Drop your name and number — a consultant will call you back, usually same day.</p>
+                        <form class="quick-capture-form" id="quickCaptureForm" onsubmit="return submitQuickCapture(event)">
+                            <input type="text" placeholder="Your name" required aria-label="Your name">
+                            <input type="tel" placeholder="Phone number" required aria-label="Phone number">
+                            <button type="submit" class="btn btn-primary-custom"><i class="bi bi-telephone-outbound me-2"></i>Request Callback</button>
+                        </form>
+                        <div id="quickCaptureSuccess" class="quick-capture-success d-none">
+                            <i class="bi bi-check-circle-fill"></i> Got it — we'll call you back shortly.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><i class="bi bi-globe-americas me-2" style="color:var(--primary);"></i>Gen-Ardent Immigration</div>
+                <p class="footer-desc">Leading Canadian immigration consultancy based in Sri Lanka, serving clients globally with integrity and excellence since 2011.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="canada-immigration.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Canada Immigration</a></li>
+                    <li><a href="other-countries.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Other Countries</a></li>
+                    <li><a href="legal-services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Legal Services</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Company</h6>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>About Us</a></li>
+                    <li><a href="team.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Our Team</a></li>
+                    <li><a href="success-stories.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Success Stories</a></li>
+                    <li><a href="news.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>News</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="footer-title">Our Offices</h6>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Sri Lanka HQ</h6>
+                    <p>45 Galle Road, Kollupitiya, Colombo 03</p>
+                    <p><a href="tel:+94112345678" style="color:rgba(255,255,255,0.5);text-decoration:none;">+94 11 234 5678</a></p>
+                </div>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Galle Branch</h6>
+                    <p>12 Wakwella Road, Galle</p>
+                    <p><a href="tel:+94912233445" style="color:rgba(255,255,255,0.5);text-decoration:none;">+94 91 223 3445</a></p>
+                </div>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Canada Office</h6>
+                    <p>Suite 400, 5121 Sackville St, Halifax, NS</p>
+                    <p><a href="tel:+19024234567" style="color:rgba(255,255,255,0.5);text-decoration:none;">+1 (902) 423 4567</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom row align-items-center">
+            <div class="col-md-6 small" style="color:rgba(255,255,255,0.4);">&copy; 2026 Gen-Ardent Immigration Inc.</div>
+            <div class="col-md-6 text-md-end small" style="color:rgba(255,255,255,0.4);">
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:16px;">Privacy</a>
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">Terms</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="trust-footer">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-3 text-center">
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ICCRC<br>Regulated</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ISO<br>9001:2015</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CAPIC<br>Member</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">SLAA<br>Accredited</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CCI<br>France</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">Secure<br>SSL</div></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="chatbot-widget">
+    <button class="chatbot-toggle" onclick="toggleChatbot()"><i class="bi bi-chat-dots-fill"></i></button>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header d-flex justify-content-between align-items-center">
+            <div><i class="bi bi-robot me-2"></i><strong>Gen-Ardent Assistant</strong></div>
+            <button class="btn btn-sm btn-link text-white" onclick="toggleChatbot()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotMessages">
+            <div class="chat-msg bot">
+                <div class="fw-bold mb-1" style="color:var(--primary);"><i class="bi bi-robot me-1"></i>Assistant</div>
+                Hello! How can I help you today?
+            </div>
+            <div class="mb-3">
+                <button class="quick-reply" onclick="sendQuickReply('visa process')">Visa Process</button>
+                <button class="quick-reply" onclick="sendQuickReply('study abroad')">Study Abroad</button>
+                <button class="quick-reply" onclick="sendQuickReply('consultation')">Consultation</button>
+                <button class="quick-reply" onclick="sendQuickReply('work visa')">Work Visa</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <form onsubmit="return handleChatbotSubmit(event)">
+                <div class="input-group">
+                    <input type="text" class="form-control chatbot-input" id="chatbotInput" placeholder="Type your question...">
+                    <button class="btn chatbot-send" type="submit"><i class="bi bi-send"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()"><i class="bi bi-chevron-double-up fs-6"></i>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+function bookConsultation(e) {
+    e.preventDefault();
+    if (!validateForm('consultationForm')) return false;
+    document.getElementById('consultationSuccess').classList.remove('d-none');
+    document.getElementById('consultationForm').reset();
+    setTimeout(() => document.getElementById('consultationSuccess').classList.add('d-none'), 6000);
+    return false;
+}
+function submitQuickCapture(e) {
+    e.preventDefault();
+    if (!validateForm('quickCaptureForm')) return false;
+    document.getElementById('quickCaptureSuccess').classList.remove('d-none');
+    document.getElementById('quickCaptureForm').reset();
+    setTimeout(() => document.getElementById('quickCaptureSuccess').classList.add('d-none'), 6000);
+    return false;
+}
+</script>
+</body>
+</html>

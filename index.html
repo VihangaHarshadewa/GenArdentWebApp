@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<head>
+<title>Gen-Ardent Immigration Inc</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+/* HERO SPECIFIC */
+.hero-section { 
+    position: relative; 
+    min-height: 100vh; 
+    overflow: hidden; 
+}
+
+.hero-bg { 
+    position: absolute;
+    inset: 0; 
+    background: var(--gradient-hero); 
+}
+
+
+.hero-bg::before { 
+
+    content: '';
+    position: absolute;
+    inset: 0; background: url('assets/images/image06.jpg') center/cover; 
+    opacity: 0.15; 
+    mix-blend-mode: overlay; 
+}
+
+.hero-bg::after {
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: linear-gradient(135deg, rgba(15,23,42,0.9) 0%, rgba(26,58,92,0.7) 50%, rgba(15,23,42,0.9) 100%); 
+}
+
+.hero-particles { 
+    position: absolute;
+    inset: 0;
+    overflow: hidden; 
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(100vh) scale(0); opacity: 0; } 
+    10% { opacity: 1; } 
+    90% { opacity: 1; } 
+    100% { transform: translateY(-100px) scale(1); opacity: 0; } 
+}
+
+.hero-content { 
+    position: relative; 
+    z-index: 2; 
+    padding-top: 120px; 
+    padding-bottom: 80px; 
+}
+
+.hero-badge { 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 8px; 
+    background: rgba(196,30,58,0.15); 
+    border: 1px solid rgba(196,30,58,0.3); 
+    color: var(--primary-light); 
+    padding: 8px 20px; 
+    border-radius: 50px; 
+    font-size: 0.8rem; 
+    font-weight: 600; 
+    letter-spacing: 1px; 
+    text-transform: uppercase; 
+    margin-bottom: 30px; 
+    animation: fadeInDown 0.8s ease; 
+}
+
+.hero-title { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2.5rem, 6vw, 5rem); 
+    font-weight: 800; 
+    color: white; 
+    line-height: 1.1; 
+    margin-bottom: 24px; 
+    animation: fadeInUp 0.8s ease 0.2s both; 
+}
+
+.hero-title .highlight { 
+    background: var(--gradient-accent); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text; 
+}
+
+.hero-subtitle { 
+    font-size: 1.15rem; 
+    color: rgba(255,255,255,0.7);
+    max-width: 540px; 
+    line-height: 1.7; 
+    margin-bottom: 40px; 
+    animation: fadeInUp 0.8s ease 0.4s both; 
+}
+
+.hero-buttons { 
+    display: flex; 
+    gap: 16px; 
+    flex-wrap: wrap; 
+    animation: fadeInUp 0.8s ease 0.6s both; 
+}
+
+.hero-panel { 
+    background: rgba(255,255,255,0.08); 
+    backdrop-filter: blur(20px); 
+    border: 1px solid rgba(255,255,255,0.1); 
+    border-radius: 24px; 
+    padding: 30px; 
+    animation: fadeInRight 1s ease 0.5s both; 
+}
+
+.hero-panel-img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 16px; 
+    margin-bottom: 20px; 
+}
+
+.hero-stat { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    padding: 12px 0; 
+    border-bottom: 1px solid rgba(255,255,255,0.08); 
+}
+
+.hero-stat:last-child { 
+    border-bottom: none;
+ }
+
+.hero-stat-icon { 
+    width: 44px; 
+    height: 44px; 
+    background: rgba(196,30,58,0.2); 
+    border-radius: 12px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: var(--primary-light); 
+    font-size: 1.1rem; 
+}
+
+.hero-stat-value { 
+    color: white; 
+    font-weight: 700; 
+    font-size: 1.1rem; 
+}
+
+.hero-stat-label { 
+    color: rgba(255,255,255,0.5); 
+    font-size: 0.8rem; 
+}
+
+.hero-cities { 
+    position: absolute; 
+    bottom: 0; 
+    left: 0; 
+    right: 0; 
+    padding: 30px 0; 
+    background: linear-gradient(to top, rgba(15,23,42,0.95), transparent);
+    z-index: 2; 
+}
+
+.city-item { 
+    text-align: center; 
+    color: rgba(255,255,255,0.6); 
+    font-size: 0.8rem; 
+    font-weight: 500; 
+}
+
+.city-item i { 
+    display: block; 
+    font-size: 1.5rem; 
+    margin-bottom: 6px; 
+    color: var(--accent); 
+}
+
+@keyframes fadeInDown { 
+    from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } 
+}
+
+@keyframes fadeInUp { 
+    from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } 
+}
+
+@keyframes fadeInRight { 
+    from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } 
+}
+
+/* TRUST BAR */
+.trust-bar { 
+    background: var(--card-bg); 
+    padding: 40px 0; 
+    border-bottom: 1px solid var(--card-border); 
+}
+
+.trust-item { 
+    text-align: center; 
+    padding: 20px; 
+    border-radius: 16px; 
+    transition: all 0.3s; 
+}
+
+.trust-item:hover { 
+    background: var(--light); 
+    transform: translateY(-4px); 
+}
+
+.trust-item i { 
+    font-size: 2.2rem; 
+    background: var(--gradient-primary); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text; 
+    margin-bottom: 12px; 
+    display: block; 
+}
+
+.trust-item .trust-title { 
+    font-weight: 700; 
+    font-size: 0.9rem; 
+    color: var(--dark); 
+}
+
+.trust-item .trust-desc { 
+    font-size: 0.75rem; 
+    color: var(--gray); 
+    margin-top: 4px; 
+}
+
+/* SERVICES */
+.services-section { 
+    padding: 100px 0; 
+}
+
+.service-card {
+    background: var(--card-bg); 
+    border-radius: 24px; 
+    padding: 40px 30px; 
+    border: 1px solid var(--card-border); 
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    position: relative; 
+    overflow: hidden; 
+    height: 100%; 
+}
+
+.service-card::before { 
+    content: ''; 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    height: 4px; 
+    background: var(--gradient-primary); 
+    transform: scaleX(0); 
+    transform-origin: left; 
+    transition: transform 0.4s ease; 
+}
+
+.service-card:hover { 
+    transform: translateY(-12px); 
+    box-shadow: var(--shadow-medium); 
+}
+
+.service-card:hover::before { 
+    transform: scaleX(1); 
+}
+
+.service-icon-wrap { 
+    width: 72px; 
+    height: 72px; 
+    border-radius: 20px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 1.8rem; 
+    margin-bottom: 24px; 
+    position: relative; 
+}
+
+.service-icon-wrap::after { 
+    content: ''; 
+    position: absolute; 
+    inset: -4px; 
+    border-radius: 24px; 
+    opacity: 0.2; 
+    z-index: -1; 
+}
+
+.service-card:nth-child(1) .service-icon-wrap { 
+    background: rgba(196,30,58,0.1); 
+    color: var(--primary); 
+}
+
+.service-card:nth-child(1) .service-icon-wrap::after { 
+    background: var(--primary); 
+}
+
+.service-card:nth-child(2) .service-icon-wrap { 
+    background: rgba(26,58,92,0.1); 
+    color: var(--secondary); 
+}
+
+.service-card:nth-child(2) .service-icon-wrap::after { 
+    background: var(--secondary); 
+}
+
+.service-card:nth-child(3) .service-icon-wrap { 
+    background: rgba(244,162,97,0.15); 
+    color: var(--accent-dark); 
+}
+
+.service-card:nth-child(3) .service-icon-wrap::after { 
+    background: var(--accent-dark); 
+}
+
+.service-card h4 { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 700; 
+    font-size: 1.4rem; 
+    margin-bottom: 12px; 
+}
+
+.service-card p { 
+    color: var(--gray); 
+    font-size: 0.92rem; 
+    line-height: 1.7; 
+    margin-bottom: 20px; 
+}
+
+.service-features { 
+    list-style: none; 
+    padding: 0; 
+    margin: 0 0 24px; 
+}
+
+.service-features li { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    padding: 6px 0; 
+    font-size: 0.85rem; 
+    color: var(--dark-light); 
+}
+
+.service-features li i { 
+    color: #22c55e; 
+    font-size: 1rem; 
+}
+
+.service-btn { 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 8px; 
+    font-weight: 600; 
+    font-size: 0.88rem; 
+    color: var(--primary); 
+    text-decoration: none; 
+    transition: all 0.3s; 
+}
+
+.service-btn:hover { 
+    gap: 14px; 
+    color: var(--primary-dark); 
+}
+
+/* RECOMMENDATION */
+.recommend-section { 
+    background: var(--gradient-hero); 
+    padding: 80px 0; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.recommend-section::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image09.jpg') center/cover; 
+    opacity: 0.08; 
+}
+
+.interest-btn { 
+    background: rgba(255,255,255,0.08); 
+    border: 1px solid rgba(255,255,255,0.15); 
+    color: white; 
+    padding: 16px 32px; 
+    border-radius: 50px; 
+    font-weight: 600; 
+    font-size: 0.9rem; 
+    transition: all 0.3s; 
+    cursor: pointer; 
+    backdrop-filter: blur(10px); 
+}
+
+.interest-btn:hover, .interest-btn.active { 
+    background: var(--gradient-accent); 
+    border-color: transparent; 
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 30px rgba(244,162,97,0.3); 
+}
+
+.recommendation-result { 
+    background: rgba(255,255,255,0.08); 
+    backdrop-filter: blur(20px); 
+    border: 1px solid rgba(255,255,255,0.15); 
+    border-radius: 24px; 
+    padding: 30px; 
+    margin-top: 30px; 
+    opacity: 0; 
+    transform: translateY(20px); 
+    transition: all 0.5s ease; 
+}
+
+.recommendation-result.show { 
+    opacity: 1; 
+    transform: translateY(0); 
+}
+
+.recommendation-result h5 { 
+    color: var(--accent); 
+    font-weight: 700; 
+}
+
+.recommendation-result p { 
+    color: rgba(255,255,255,0.8); 
+    margin-bottom: 16px; 
+}
+
+/* NEWS */
+.news-section { 
+    padding: 100px 0;
+ }
+
+.news-card { 
+    background: var(--card-bg); 
+    border-radius: 20px; 
+    overflow: hidden; 
+    border: 1px solid var(--card-border); 
+    transition: all 0.4s; 
+    height: 100%; 
+}
+
+.news-card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: var(--shadow-medium); 
+}
+
+.news-img-wrap { 
+    position: relative; 
+    height: 200px; 
+    overflow: hidden; 
+}
+
+.news-img-wrap img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: transform 0.6s; 
+}
+
+.news-card:hover .news-img-wrap img { 
+    transform: scale(1.08); 
+}
+
+.news-badge { 
+    position: absolute; 
+    top: 16px; 
+    left: 16px; 
+    padding: 6px 14px; 
+    border-radius: 50px; 
+    font-size: 0.7rem; 
+    font-weight: 700; 
+    letter-spacing: 1px; 
+}
+
+.news-body { 
+    padding: 24px; 
+}
+
+.news-date { 
+    font-size: 0.8rem; 
+    color: var(--gray); 
+    display: flex; 
+    align-items: center; 
+    gap: 6px; 
+}
+
+.news-title { 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 700; 
+    font-size: 1.15rem; 
+    margin: 10px 0; 
+    color: var(--dark); 
+    line-height: 1.4; 
+}
+
+.news-desc { 
+    color: var(--gray); 
+    font-size: 0.88rem; 
+    line-height: 1.6; 
+}
+
+.news-link { 
+    display: inline-flex; 
+    align-items: center;
+    gap: 6px; 
+    color: var(--primary); 
+    font-weight: 600; 
+    font-size: 0.85rem; 
+    text-decoration: none; 
+    margin-top: 12px; 
+    transition: gap 0.3s; 
+}
+.news-link:hover {
+    gap: 12px; 
+}
+
+/* SCHOLARSHIPS */
+.scholar-section {
+    background: var(--page-bg-alt);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s ease;
+}
+
+.scholar-section::before { 
+    content: ''; 
+    position: absolute; 
+    top: -100px; 
+    right: -100px; 
+    width: 400px; 
+    height: 400px; 
+    background: radial-gradient(circle, rgba(196,30,58,0.05) 0%, transparent 70%); 
+    border-radius: 50%; 
+}
+
+.scholar-feature { 
+    display: flex; 
+    align-items: flex-start;
+    gap: 16px; 
+    padding: 16px; 
+    border-radius: 16px; 
+    transition: all 0.3s; 
+}
+
+.scholar-feature:hover { 
+    background: var(--card-bg); 
+    box-shadow: var(--shadow-soft); 
+}
+
+.scholar-feature i { 
+    width: 48px; 
+    height: 48px; 
+    background: var(--gradient-primary); 
+    border-radius: 14px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white;
+    font-size: 1.2rem; 
+    flex-shrink: 0; 
+}
+
+.scholar-feature h6 { 
+    font-weight: 700; 
+    margin-bottom: 4px; 
+}
+
+.scholar-feature p { 
+    color: var(--gray); 
+    font-size: 0.85rem;
+    margin: 0; 
+}
+
+.scholar-card {
+    background: var(--card-bg);
+    color: var(--dark);
+    border: 1px solid var(--card-border) !important;
+}
+
+.scholar-list-item { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--card-border); 
+    transition: all 0.3s; 
+}
+
+.scholar-list-item:hover { 
+    background: rgba(196,30,58,0.02);
+    border-radius: 12px; 
+}
+
+.scholar-list-item:last-child { 
+    border-bottom: none; 
+}
+
+
+/* TESTIMONIALS */
+.testimonial-section { 
+    padding: 100px 0; 
+}
+
+.testimonial-card { 
+    background: var(--card-bg); 
+    border-radius: 24px; 
+    padding: 50px 40px; 
+    text-align: center; 
+    border: 1px solid var(--card-border); 
+    box-shadow: var(--shadow-soft); 
+    position: relative; 
+}
+
+.testimonial-card::before { 
+    content: '"'; 
+    font-family: 'Playfair Display', serif; 
+    font-size: 8rem; 
+    line-height: 1; 
+    color: var(--primary); 
+    opacity: 0.1; 
+    position: absolute; 
+    top: 10px; 
+    left: 30px; 
+}
+
+.testimonial-avatar { 
+    width: 80px; 
+    height: 80px; 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-weight: 700; 
+    font-size: 1.5rem; 
+    color: white; 
+    margin: 0 auto 20px; 
+    position: relative; 
+}
+
+.testimonial-avatar::after { 
+    content: ''; 
+    position: absolute; 
+    inset: -4px; 
+    border-radius: 50%; 
+    border: 3px solid var(--primary); 
+    opacity: 0.3; 
+}
+
+.testimonial-text { 
+    font-size: 1.1rem; 
+    color: var(--dark-light); 
+    line-height: 1.8; 
+    font-style: italic; 
+    margin-bottom: 24px; 
+}
+
+.testimonial-name { 
+    font-weight: 700; 
+    font-size: 1.1rem; 
+}
+
+.testimonial-role { 
+    color: var(--gray); 
+    font-size: 0.85rem; 
+}
+
+.testimonial-stars { 
+    color: #f59e0b; 
+    font-size: 0.9rem; 
+    margin-top: 8px; 
+}
+
+.carousel-indicators-custom { 
+    display: flex; 
+    justify-content: center; 
+    gap: 10px; 
+    margin-top: 30px; 
+}
+
+.carousel-dot { 
+    width: 12px; 
+    height: 12px; 
+    border-radius: 50%; 
+    background: #e2e8f0; 
+    border: none; 
+    cursor: pointer; 
+    transition: all 0.3s; 
+}
+
+.carousel-dot.active { 
+    background: var(--primary); 
+    width: 32px; 
+    border-radius: 6px; 
+}
+
+/* STATS */
+.stats-section { 
+    background: var(--gradient-hero); 
+    padding: 80px 0; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.stats-section::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image07.jpg') center/cover; 
+    opacity: 0.1; 
+}
+
+.stat-item { 
+    text-align: center; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.stat-number { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2.5rem, 5vw, 4rem); 
+    font-weight: 800; 
+    background: var(--gradient-accent); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text; 
+    line-height: 1; 
+}
+
+.stat-label { 
+    color: rgba(255,255,255,0.6); 
+    font-size: 0.9rem; 
+    font-weight: 500; 
+    margin-top: 10px; 
+    letter-spacing: 1px; 
+}
+
+.stat-divider { 
+    width: 1px; 
+    height: 60px; 
+    background: rgba(255,255,255,0.1); 
+}
+
+/* NEWSLETTER */
+.newsletter-section { 
+    background: var(--page-bg-alt); 
+    padding: 80px 0; 
+    transition: background 0.3s; 
+}
+
+.newsletter-form { 
+    max-width: 500px; 
+    margin: 0 auto; 
+}
+
+.newsletter-input { 
+    border: 2px solid var(--input-border); 
+    border-radius: 50px 0 0 50px; 
+    padding: 16px 24px; 
+    font-size: 0.95rem; 
+    transition: all 0.3s; 
+    background: var(--input-bg); 
+    color: var(--dark); 
+}
+
+.newsletter-input:focus {
+    border-color: var(--primary); 
+    box-shadow: 0 0 0 4px rgba(196,30,58,0.1); 
+}
+
+.newsletter-btn { 
+    background: var(--gradient-primary); 
+    border: none; 
+    color: white; 
+    padding: 16px 32px; 
+    border-radius: 0 50px 50px 0; 
+    font-weight: 700; 
+    transition: all 0.3s; 
+}
+
+.newsletter-btn:hover { 
+    box-shadow: 0 4px 20px rgba(196,30,58,0.3); 
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+.hero-content { padding-top: 100px; }
+.hero-panel { margin-top: 40px; }
+.stat-divider { display: none; }
+}
+@media (max-width: 576px) {
+.hero-title { font-size: 2.2rem; }
+.section-title { font-size: 1.8rem; }
+.testimonial-card { padding: 30px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+        <div class="loader-maple">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L55 25 L75 15 L65 35 L85 30 L70 45 L90 50 L70 55 L85 70 L65 65 L75 85 L55 75 L50 95 L45 75 L25 85 L35 65 L15 70 L30 55 L10 50 L30 45 L15 30 L35 35 L25 15 L45 25 Z"/>
+            </svg>
+        </div>
+        <div class="loader-text">GEN-ARDENT</div>
+    </div>
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex align-items-center gap-4">
+                <a href="tel:+94112345678"><i class="bi bi-telephone-fill me-1"></i> +94 11 234 5678</a>
+                <a href="mailto:info@genardent.com"><i class="bi bi-envelope-fill me-1"></i> info@genardent.com</a>
+            </div>
+            <div class="col-md-6 text-md-end d-none d-md-block">
+                <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-youtube"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo/logo.png" class="brand-logo" width="60" height="auto">
+            Gen-Ardent
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="canada-immigration.html"><i class="bi bi-flag-fill me-2 text-danger"></i>Canada Immigration</a></li>
+                        <li><a class="dropdown-item" href="other-countries.html"><i class="bi bi-globe me-2 text-primary"></i>Other Countries</a></li>
+                        <li><a class="dropdown-item" href="legal-services.html"><i class="bi bi-shield-check me-2 text-success"></i>Legal Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html">All Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="success-stories.html">Success Stories</a></li>
+                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News & Updates</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="contact.html#consultation" class="btn btn-consult">Book Consultation</a>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <div class="nav-search" id="navSearch">
+                        <button type="button" class="nav-search-toggle" id="navSearchToggle" onclick="toggleNavSearch(event)" aria-label="Search" aria-expanded="false" title="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        <div class="nav-search-dropdown">
+                            <form class="nav-search-form" onsubmit="return submitNavSearch(event)">
+                                <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search the site..." autocomplete="off" aria-label="Search the site">
+                                <button type="submit" class="nav-search-submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+                            </form>
+                            <div class="nav-search-results" id="navSearchResults"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero-section" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-badge">
+                        <i class="bi bi-award-fill"></i>
+                        ICCRC Regulated Consultants
+                    </div>
+                    <h1 class="hero-title">
+                        Your Canadian<br>
+                        <span class="highlight">Dream Starts Here</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Express Entry, Provincial Nominee Programs, Study Permits & Work Visas. 
+                        Trusted by 15,000+ clients with a 95% success rate.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="canada-immigration.html" class="btn btn-hero-primary">
+                            <i class="bi bi-compass-fill me-2"></i>Explore Pathways
+                        </a>
+                        <a href="contact.html#consultation" class="btn btn-hero-outline">
+                            <i class="bi bi-calendar-check me-2"></i>Free Assessment
+                        </a>
+                    </div>
+                    <div class="d-flex gap-4 mt-5">
+                        <div>
+                            <div style="font-size:1.8rem;font-weight:800;color:var(--accent);">15K+</div>
+                            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Visas Approved</div>
+                        </div>
+                        <div style="width:1px;background:rgba(255,255,255,0.1);"></div>
+                        <div>
+                            <div style="font-size:1.8rem;font-weight:800;color:var(--accent);">95%</div>
+                            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Success Rate</div>
+                        </div>
+                        <div style="width:1px;background:rgba(255,255,255,0.1);"></div>
+                        <div>
+                            <div style="font-size:1.8rem;font-weight:800;color:var(--accent);">15+</div>
+                            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5);">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <div class="hero-panel">
+                        <img src="assets/images/image11.jpg" alt="Toronto Skyline" class="hero-panel-img">
+                        <div class="hero-stat">
+                            <div class="hero-stat-icon"><i class="bi bi-check-circle-fill"></i></div>
+                            <div>
+                                <div class="hero-stat-value">Study Permit Approved</div>
+                                <div class="hero-stat-label">Sanjay K. - Jan 2026</div>
+                            </div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-icon"><i class="bi bi-briefcase-fill"></i></div>
+                            <div>
+                                <div class="hero-stat-value">Work Permit Approved</div>
+                                <div class="hero-stat-label">Priya F. - Mar 2026</div>
+                            </div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-icon"><i class="bi bi-heart-fill"></i></div>
+                            <div>
+                                <div class="hero-stat-value">Family Sponsorship</div>
+                                <div class="hero-stat-label">Raj & Sumitra - May 2026</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-cities d-none d-md-block">
+        <div class="container">
+            <div class="row justify-content-center g-4">
+                <div class="col-auto city-item"><i class="bi bi-buildings"></i>Toronto</div>
+                <div class="col-auto city-item"><i class="bi bi-buildings"></i>Vancouver</div>
+                <div class="col-auto city-item"><i class="bi bi-buildings"></i>Montreal</div>
+                <div class="col-auto city-item"><i class="bi bi-buildings"></i>Calgary</div>
+                <div class="col-auto city-item"><i class="bi bi-buildings"></i>Halifax</div>
+                <div class="col-auto city-item"><i class="bi bi-buildings"></i>Ottawa</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<section class="trust-bar">
+    <div class="container">
+        <div class="text-center mb-4 reveal">
+            <div class="section-label" style="display:inline-block;">Accreditations & Certifications</div>
+            <h4 class="fw-bold mt-1" style="font-family:'Playfair Display',serif;">Trusted, Certified & Fully Accredited</h4>
+        </div>
+        <div class="row g-3 justify-content-center mb-4 reveal">
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="trust-item" style="border:2px solid rgba(196,30,58,0.15);border-radius:16px;">
+                    <i class="bi bi-shield-check"></i>
+                    <div class="trust-title">ICCRC</div>
+                    <div class="trust-desc">Regulated Consultants</div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="trust-item" style="border:2px solid rgba(196,30,58,0.15);border-radius:16px;">
+                    <i class="bi bi-award"></i>
+                    <div class="trust-title">ISO 9001:2015</div>
+                    <div class="trust-desc">Quality Management</div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="trust-item" style="border:2px solid rgba(196,30,58,0.15);border-radius:16px;">
+                    <i class="bi bi-patch-check-fill"></i>
+                    <div class="trust-title">CAPIC</div>
+                    <div class="trust-desc">Consultants Assoc.</div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="trust-item" style="border:2px solid rgba(196,30,58,0.15);border-radius:16px;">
+                    <i class="bi bi-building"></i>
+                    <div class="trust-title">SLAA</div>
+                    <div class="trust-desc">Lanka Accredited</div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="trust-item" style="border:2px solid rgba(196,30,58,0.15);border-radius:16px;">
+                    <i class="bi bi-globe2"></i>
+                    <div class="trust-title">CCI France</div>
+                    <div class="trust-desc">EU Business Partner</div>
+                </div>
+            </div>
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="trust-item" style="border:2px solid rgba(196,30,58,0.15);border-radius:16px;">
+                    <i class="bi bi-lock-fill"></i>
+                    <div class="trust-title">SSL Secure</div>
+                    <div class="trust-desc">Data Protected</div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-3">
+            <div class="col-6 col-md-3">
+                <div class="trust-item">
+                    <i class="bi bi-clock-history"></i>
+                    <div class="trust-title">15+ Years</div>
+                    <div class="trust-desc">Industry experience</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="trust-item">
+                    <i class="bi bi-people-fill"></i>
+                    <div class="trust-title">10,000+ Clients</div>
+                    <div class="trust-desc">Served globally</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="trust-item">
+                    <i class="bi bi-graph-up-arrow"></i>
+                    <div class="trust-title">95% Success Rate</div>
+                    <div class="trust-desc">Visa approvals</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="trust-item">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <div class="trust-title">3 Offices</div>
+                    <div class="trust-desc">Colombo, Galle & Canada</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services-section" id="services">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div class="section-label">Our Services</div>
+            <h2 class="section-title">Immigration Pathways<br>Tailored for You</h2>
+            <p class="section-subtitle">Comprehensive visa and immigration solutions for students, professionals, and families seeking a new life in Canada.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div class="service-card">
+                    <div class="service-icon-wrap"><i class="bi bi-flag-fill"></i></div>
+                    <h4>Canada Immigration</h4>
+                    <p>Our flagship service with the highest success rates. From Express Entry to Provincial Nominee Programs.</p>
+                    <ul class="service-features">
+                        <li><i class="bi bi-check-circle-fill"></i> Express Entry Profile</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Provincial Nominee</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Family Sponsorship</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Business Immigration</li>
+                    </ul>
+                    <a href="canada-immigration.html" class="service-btn">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div class="service-card">
+                    <div class="service-icon-wrap"><i class="bi bi-globe2"></i></div>
+                    <h4>Other Countries</h4>
+                    <p>Explore opportunities beyond Canada with our global visa expertise across multiple destinations.</p>
+                    <ul class="service-features">
+                        <li><i class="bi bi-check-circle-fill"></i> Australia PR & Study</li>
+                        <li><i class="bi bi-check-circle-fill"></i> UK Work & Student Visas</li>
+                        <li><i class="bi bi-check-circle-fill"></i> USA F1 & H1B Pathways</li>
+                        <li><i class="bi bi-check-circle-fill"></i> New Zealand & Europe</li>
+                    </ul>
+                    <a href="other-countries.html" class="service-btn">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div class="service-card">
+                    <div class="service-icon-wrap"><i class="bi bi-shield-check"></i></div>
+                    <h4>Legal Services</h4>
+                    <p>Expert legal representation for complex immigration matters, appeals, and judicial reviews.</p>
+                    <ul class="service-features">
+                        <li><i class="bi bi-check-circle-fill"></i> Visa Refusal Appeals</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Judicial Reviews</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Legal Representation</li>
+                        <li><i class="bi bi-check-circle-fill"></i> Complex Cases</li>
+                    </ul>
+                    <a href="legal-services.html" class="service-btn">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MIGRATION PLANS ===== -->
+<section style="background:var(--page-bg-alt);padding:80px 0;transition:background 0.3s;">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div class="section-label">Migration Plans</div>
+            <h2 class="section-title">Choose Your Migration Plan</h2>
+            <p class="section-subtitle">Structured, transparent packages designed around your life goals — whether you want to study, work, or permanently settle abroad.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div style="background:var(--card-bg);border-radius:24px;border:1px solid var(--card-border);padding:36px;height:100%;text-align:center;transition:all 0.3s;position:relative;overflow:hidden;" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='var(--shadow-medium)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'">
+                    <div style="width:70px;height:70px;background:rgba(196,30,58,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
+                        <i class="bi bi-mortarboard-fill fs-2" style="color:var(--primary);"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2" style="font-family:'Playfair Display',serif;">Study & Settle Plan</h5>
+                    <p class="text-muted small mb-4">Study in Canada or Australia, work part-time during studies, then transition to PR via post-graduate work permit.</p>
+                    <ul class="list-unstyled text-start small text-muted mb-4">
+                        <li class="py-1 border-bottom"><i class="bi bi-check-circle-fill text-success me-2"></i>University / College admission</li>
+                        <li class="py-1 border-bottom"><i class="bi bi-check-circle-fill text-success me-2"></i>Study permit processing</li>
+                        <li class="py-1 border-bottom"><i class="bi bi-check-circle-fill text-success me-2"></i>Post-Grad Work Permit (PGWP)</li>
+                        <li class="py-1"><i class="bi bi-check-circle-fill text-success me-2"></i>PR application (Express Entry)</li>
+                    </ul>
+                    <a href="canada-immigration.html" class="btn btn-consult w-100">Explore Plan</a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div style="background:var(--gradient-hero);border-radius:24px;border:none;padding:36px;height:100%;text-align:center;transition:all 0.3s;position:relative;overflow:hidden;" onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='none'">
+                    <div style="position:absolute;top:14px;right:14px;"><span class="badge" style="background:var(--gradient-accent);border-radius:50px;padding:6px 14px;">Most Popular</span></div>
+                    <div style="width:70px;height:70px;background:rgba(244,162,97,0.2);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
+                        <i class="bi bi-briefcase-fill fs-2" style="color:var(--accent);"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2 text-white" style="font-family:'Playfair Display',serif;">Work & PR Plan</h5>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;margin-bottom:24px;">Secure a job offer in Canada, get an LMIA-backed work permit, then fast-track to permanent residency.</p>
+                    <ul class="list-unstyled text-start small mb-4" style="color:rgba(255,255,255,0.7);">
+                        <li class="py-1 border-bottom" style="border-color:rgba(255,255,255,0.1)!important;"><i class="bi bi-check-circle-fill text-success me-2"></i>Employer matching & job offer</li>
+                        <li class="py-1 border-bottom" style="border-color:rgba(255,255,255,0.1)!important;"><i class="bi bi-check-circle-fill text-success me-2"></i>LMIA processing</li>
+                        <li class="py-1 border-bottom" style="border-color:rgba(255,255,255,0.1)!important;"><i class="bi bi-check-circle-fill text-success me-2"></i>Work permit approval</li>
+                        <li class="py-1"><i class="bi bi-check-circle-fill text-success me-2"></i>PR via CEC / PNP pathway</li>
+                    </ul>
+                    <a href="canada-immigration.html" class="btn w-100" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;font-weight:700;">Explore Plan</a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div style="background:var(--card-bg);border-radius:24px;border:1px solid var(--card-border);padding:36px;height:100%;text-align:center;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='var(--shadow-medium)'" onmouseout="this.style.transform='none';this.style.boxShadow='none'">
+                    <div style="width:70px;height:70px;background:rgba(26,58,92,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
+                        <i class="bi bi-people-fill fs-2" style="color:var(--secondary);"></i>
+                    </div>
+                    <h5 class="fw-bold mb-2" style="font-family:'Playfair Display',serif;">Family Reunion Plan</h5>
+                    <p class="text-muted small mb-4">Already in Canada? Sponsor your spouse, children, or parents to join you and build your life together.</p>
+                    <ul class="list-unstyled text-start small text-muted mb-4">
+                        <li class="py-1 border-bottom"><i class="bi bi-check-circle-fill text-success me-2"></i>Spousal / partner sponsorship</li>
+                        <li class="py-1 border-bottom"><i class="bi bi-check-circle-fill text-success me-2"></i>Parent & Grandparent (PGP)</li>
+                        <li class="py-1 border-bottom"><i class="bi bi-check-circle-fill text-success me-2"></i>Super Visa for parents</li>
+                        <li class="py-1"><i class="bi bi-check-circle-fill text-success me-2"></i>Dependent children PR</li>
+                    </ul>
+                    <a href="canada-immigration.html" class="btn btn-consult w-100">Explore Plan</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== RECOMMENDATION ENGINE ===== -->
+<section class="recommend-section" id="about">
+    <div class="container position-relative">
+        <div class="section-heading reveal">
+            <div class="section-label" style="color:var(--accent);">Find Your Path</div>
+            <h2 class="section-title">Not Sure Which Visa<br>Is Right for You?</h2>
+            <p class="section-subtitle">Select your goal and we will recommend the best immigration pathway tailored to your profile.</p>
+        </div>
+        <div class="row justify-content-center reveal">
+            <div class="col-lg-10 text-center">
+                <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+                    <button class="interest-btn" onclick="recommendService('study',this)">
+                        <i class="bi bi-book me-2"></i>Study Abroad
+                    </button>
+                    <button class="interest-btn" onclick="recommendService('work',this)">
+                        <i class="bi bi-briefcase me-2"></i>Work Overseas
+                    </button>
+                    <button class="interest-btn" onclick="recommendService('migrate',this)">
+                        <i class="bi bi-house-door me-2"></i>Permanent Residency
+                    </button>
+                    <button class="interest-btn" onclick="recommendService('family',this)">
+                        <i class="bi bi-people me-2"></i>Family Sponsorship
+                    </button>
+                </div>
+                <div id="recommendationResult" class="recommendation-result">
+                    <div class="d-flex align-items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div style="width:60px;height:60px;background:rgba(244,162,97,0.2);border-radius:16px;display:flex;align-items:center;justify-content:center;">
+                                <i class="bi bi-lightbulb-fill fs-3" style="color:var(--accent);"></i>
+                            </div>
+                        </div>
+                        <div class="text-start">
+                            <h5 id="recTitle">Recommended Pathway</h5>
+                            <p id="recText" class="mb-3">Select an option above to see your personalized recommendation.</p>
+                            <a href="contact.html" class="btn" style="background:var(--gradient-accent);border:none;color:white;border-radius:50px;padding:10px 28px;font-weight:600;">
+                                Get Started <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== NEWS ===== -->
+<section class="news-section" id="news">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div class="section-label">Latest Updates</div>
+            <h2 class="section-title">Visa News & Announcements</h2>
+            <p class="section-subtitle">Stay informed with the latest immigration policies, program changes, and opportunities.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4 reveal">
+                <div class="news-card">
+                    <div class="news-img-wrap">
+                        <img src="assets/images/image12.jpg" alt="Express Entry">
+                        <span class="news-badge bg-danger">URGENT</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-date"><i class="bi bi-calendar3"></i> June 10, 2026</div>
+                        <h5 class="news-title">Canada Increases Express Entry Draws</h5>
+                        <p class="news-desc">IRCC announces bi-weekly draws with lowered CRS thresholds for healthcare and trades occupations.</p>
+                        <a href="news.html" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div class="news-card">
+                    <div class="news-img-wrap">
+                        <img src="assets/images/image13.jpg" alt="Scholarship Fair">
+                        <span class="news-badge bg-success">PROMOTION</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-date"><i class="bi bi-calendar3"></i> June 5, 2026</div>
+                        <h5 class="news-title">Summer Scholarship Fair 2026</h5>
+                        <p class="news-desc">Meet university representatives from Toronto, UBC, and McGill. Free entry for registered students.</p>
+                        <a href="news.html" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div class="news-card">
+                    <div class="news-img-wrap">
+                        <img src="assets/images/image14.jpg" alt="UK Visa">
+                        <span class="news-badge bg-primary">UPDATE</span>
+                    </div>
+                    <div class="news-body">
+                        <div class="news-date"><i class="bi bi-calendar3"></i> May 28, 2026</div>
+                        <h5 class="news-title">UK Graduate Visa Extended to 3 Years</h5>
+                        <p class="news-desc">New post-study work rights announced for international students graduating from UK institutions.</p>
+                        <a href="news.html" class="news-link">Read More <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FREE & QUICK VISA PROMOS ===== -->
+<section style="background:linear-gradient(135deg,#0f172a 0%,#1a3a5c 100%);padding:80px 0;position:relative;overflow:hidden;">
+    <div style="position:absolute;inset:0;background:url('assets/images/image10.jpg') center/cover;opacity:0.07;"></div>
+    <div class="container position-relative">
+        <div class="section-heading reveal">
+            <div class="section-label" style="color:var(--accent);">Hot Deals</div>
+            <h2 class="section-title">Free & Quick Visa Country<br>Promotions — Act Now</h2>
+            <p class="section-subtitle">Several countries offer free or fast-track visas for Sri Lankan passport holders. Check if you qualify.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3 reveal">
+                <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:24px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(34,197,94,0.5)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(255,255,255,0.12)'">
+                    <span style="font-size:2.2rem;">🇦🇪</span>
+                    <span class="badge bg-success d-block mt-2 mb-2" style="width:fit-content;">FREE VISA</span>
+                    <h6 class="fw-bold text-white mb-2">UAE — Dubai</h6>
+                    <p style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Free visit permit for holders of valid Schengen/US/UK visa. 14-day stay, no fee.</p>
+                    <a href="news.html#visapromos" style="color:var(--accent);font-size:0.82rem;font-weight:600;text-decoration:none;">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.1s;">
+                <div style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:24px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(34,197,94,0.5)'" onmouseout="this.style.transform='none';this.style.borderColor='rgba(255,255,255,0.12)'">
+                    <span style="font-size:2.2rem;">🇸🇬</span>
+                    <span class="badge bg-success d-block mt-2 mb-2" style="width:fit-content;">FREE VISA</span>
+                    <h6 class="fw-bold text-white mb-2">Singapore</h6>
+                    <p style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Complimentary 30-day e-visit visa for Sri Lankan nationals through our fast channel.</p>
+                    <a href="news.html#visapromos" style="color:var(--accent);font-size:0.82rem;font-weight:600;text-decoration:none;">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.2s;">
+                <div style="background:rgba(255,255,255,0.07);border:2px solid rgba(244,162,97,0.35);border-radius:20px;padding:24px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='none'">
+                    <span style="font-size:2.2rem;">🇹🇷</span>
+                    <span class="badge d-block mt-2 mb-2" style="background:linear-gradient(135deg,#f4a261,#e76f51);width:fit-content;">⚡ QUICK 24hrs</span>
+                    <h6 class="fw-bold text-white mb-2">Turkey e-Visa</h6>
+                    <p style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Turkish e-Visa processed in just 24 hours. 90-day stay, multiple entry available.</p>
+                    <a href="news.html#visapromos" style="color:var(--accent);font-size:0.82rem;font-weight:600;text-decoration:none;">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.3s;">
+                <div style="background:rgba(255,255,255,0.07);border:2px solid rgba(244,162,97,0.35);border-radius:20px;padding:24px;height:100%;transition:all 0.3s;" onmouseover="this.style.transform='translateY(-6px)'" onmouseout="this.style.transform='none'">
+                    <span style="font-size:2.2rem;">🇰🇭</span>
+                    <span class="badge d-block mt-2 mb-2" style="background:linear-gradient(135deg,#f4a261,#e76f51);width:fit-content;">⚡ QUICK 3 Days</span>
+                    <h6 class="fw-bold text-white mb-2">Cambodia e-Visa</h6>
+                    <p style="color:rgba(255,255,255,0.6);font-size:0.82rem;">Approved in 3 business days. Fully online, 30-day entry into Southeast Asia.</p>
+                    <a href="news.html#visapromos" style="color:var(--accent);font-size:0.82rem;font-weight:600;text-decoration:none;">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4 reveal">
+            <a href="news.html" class="btn btn-outline-light" style="border-radius:50px;padding:12px 32px;font-weight:600;">
+                <i class="bi bi-grid me-2"></i>View All Visa Promotions
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SCHOLARSHIPS ===== -->
+<section class="scholar-section">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div class="section-label">Scholarships</div>
+            <h2 class="section-title">Study Abroad with Up to<br><span style="background:var(--gradient-accent);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">70% Tuition Scholarships</span></h2>
+            <p class="section-subtitle">Exclusive scholarship partnerships for Sri Lankan students at top universities worldwide. We specialise in A/L leavers, trained nurses, and postgraduate candidates.</p>
+        </div>
+
+        <!-- Target Audience Tabs -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4 reveal">
+                <div style="background:var(--card-bg);border-radius:20px;padding:28px;border:2px solid rgba(196,30,58,0.2);height:100%;transition:all 0.3s;" onmouseover="this.style.boxShadow='var(--shadow-medium)';this.style.transform='translateY(-6px)'" onmouseout="this.style.boxShadow='none';this.style.transform='none'">
+                    <div style="width:56px;height:56px;background:var(--gradient-primary);border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
+                        <i class="bi bi-book-fill text-white fs-4"></i>
+                    </div>
+                    <span class="badge bg-danger mb-2">A/L & School Leavers</span>
+                    <h5 class="fw-bold mb-2">Advanced Level Students</h5>
+                    <p class="text-muted small mb-3">Just completed your A/Ls? We help you secure direct undergraduate admission to Canadian, Australian & UK universities — often with scholarships covering 40–70% of tuition.</p>
+                    <ul class="list-unstyled small text-muted mb-3">
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Foundation year pathways</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Conditional admission letters</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Merit-based awards up to 70%</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>IELTS/PTE preparation guidance</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm btn-consult">Check Eligibility</a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.1s;">
+                <div style="background:var(--card-bg);border-radius:20px;padding:28px;border:2px solid rgba(26,58,92,0.2);height:100%;transition:all 0.3s;" onmouseover="this.style.boxShadow='var(--shadow-medium)';this.style.transform='translateY(-6px)'" onmouseout="this.style.boxShadow='none';this.style.transform='none'">
+                    <div style="width:56px;height:56px;background:linear-gradient(135deg,#1a3a5c,#2d5a87);border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
+                        <i class="bi bi-heart-pulse-fill text-white fs-4"></i>
+                    </div>
+                    <span class="badge bg-primary mb-2">Healthcare Professionals</span>
+                    <h5 class="fw-bold mb-2">Trained Nurses & Healthcare</h5>
+                    <p class="text-muted small mb-3">Registered nurses and healthcare workers qualify for fast-track bridging programs and Post-Graduate Diploma courses in Canada — with scholarships and direct PR pathways.</p>
+                    <ul class="list-unstyled small text-muted mb-3">
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Nursing bridging programs</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>NCLEX preparation support</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>LMIA work permit + PR pathway</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Up to 70% tuition scholarships</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm btn-consult">Check Eligibility</a>
+                </div>
+            </div>
+            <div class="col-md-4 reveal" style="transition-delay:0.2s;">
+                <div style="background:var(--card-bg);border-radius:20px;padding:28px;border:2px solid rgba(244,162,97,0.25);height:100%;transition:all 0.3s;" onmouseover="this.style.boxShadow='var(--shadow-medium)';this.style.transform='translateY(-6px)'" onmouseout="this.style.boxShadow='none';this.style.transform='none'">
+                    <div style="width:56px;height:56px;background:linear-gradient(135deg,#f4a261,#e76f51);border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
+                        <i class="bi bi-mortarboard-fill text-white fs-4"></i>
+                    </div>
+                    <span class="badge mb-2" style="background:linear-gradient(135deg,#f4a261,#e76f51);">Postgraduate</span>
+                    <h5 class="fw-bold mb-2">MSc, PhD & Short Diplomas</h5>
+                    <p class="text-muted small mb-3">Professionals and graduates can access fully-funded and partially-funded MSc, MBA, PhD, and short-term diploma programs at our 50+ partner institutions.</p>
+                    <ul class="list-unstyled small text-muted mb-3">
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>MSc & MBA programs</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>PhD with research funding</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>1-year diploma programs</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Scholarships up to 70% off</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-sm btn-consult">Check Eligibility</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-5 mb-lg-0 reveal">
+                <div class="section-label" style="margin-left:0;">Featured Scholarships</div>
+                <h3 class="fw-bold mb-3" style="font-family:'Playfair Display',serif;text-align:left;">Top Awards Available<br>Right Now</h3>
+                <div class="row g-3 mt-2">
+                    <div class="col-6">
+                        <div class="scholar-feature">
+                            <i class="bi bi-trophy"></i>
+                            <div><h6>Merit Based</h6><p>Academic excellence awards</p></div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="scholar-feature">
+                            <i class="bi bi-cash-stack"></i>
+                            <div><h6>Need Based</h6><p>Financial support grants</p></div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="scholar-feature">
+                            <i class="bi bi-cpu"></i>
+                            <div><h6>STEM Focused</h6><p>Science & technology</p></div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="scholar-feature">
+                            <i class="bi bi-heart-pulse"></i>
+                            <div><h6>Healthcare</h6><p>Nursing & medical fields</p></div>
+                        </div>
+                    </div>
+                </div>
+                <a href="contact.html" class="btn btn-consult mt-4">
+                    <i class="bi bi-check-circle me-2"></i>Check My Scholarship Eligibility
+                </a>
+            </div>
+            <div class="col-lg-6 reveal" style="transition-delay:0.2s;">
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden scholar-card">
+                    <div class="card-header bg-dark text-white py-4 d-flex align-items-center">
+                        <i class="bi bi-mortarboard-fill me-2 fs-4"></i>
+                        <h5 class="mb-0 fw-bold">Featured Scholarships</h5>
+                        <span class="badge bg-success ms-auto">Up to 70% Off</span>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="scholar-list-item">
+                            <div><div class="fw-bold">Lester B. Pearson Scholarship</div><div class="small text-muted">University of Toronto</div></div>
+                            <span class="badge bg-success rounded-pill px-3">Full Ride</span>
+                        </div>
+                        <div class="scholar-list-item">
+                            <div><div class="fw-bold">International Leader of Tomorrow</div><div class="small text-muted">UBC Vancouver</div></div>
+                            <span class="badge bg-primary rounded-pill px-3">Up to 70%</span>
+                        </div>
+                        <div class="scholar-list-item">
+                            <div><div class="fw-bold">Nurse Bridging Scholarship</div><div class="small text-muted">Humber College, Toronto</div></div>
+                            <span class="badge bg-danger rounded-pill px-3">Up to 60%</span>
+                        </div>
+                        <div class="scholar-list-item">
+                            <div><div class="fw-bold">A/L Pathway Entrance Award</div><div class="small text-muted">Seneca Polytechnic</div></div>
+                            <span class="badge bg-warning text-dark rounded-pill px-3">Up to 50%</span>
+                        </div>
+                        <div class="scholar-list-item">
+                            <div><div class="fw-bold">Waterloo International MSc</div><div class="small text-muted">University of Waterloo</div></div>
+                            <span class="badge bg-primary rounded-pill px-3">Up to 40%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonial-section" id="stories">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div class="section-label">Testimonials</div>
+            <h2 class="section-title">Success Stories</h2>
+            <p class="section-subtitle">Real clients, real results. Hear from those who made their Canadian dream a reality.</p>
+        </div>
+        <div class="row justify-content-center reveal">
+            <div class="col-lg-8">
+                <div id="testimonialCarousel" class="position-relative">
+                    <div class="testimonial-slides">
+                        <div class="testimonial-slide active" data-index="0">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" style="background:var(--gradient-primary);">SK</div>
+                                <p class="testimonial-text">"Gen-Ardent made my Canadian student visa process seamless. From university selection to visa stamping, their team was with me every step. I am now studying Computer Science at UBC!"</p>
+                                <div class="testimonial-name">Sanjay Kumar</div>
+                                <div class="testimonial-role">Study Permit Approved - Vancouver, Canada</div>
+                                <div class="testimonial-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-slide" data-index="1" style="display:none;">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" style="background:linear-gradient(135deg,#22c55e,#16a34a);">PF</div>
+                                <p class="testimonial-text">"After my nursing registration in Sri Lanka, I had no idea how to migrate. Gen-Ardent secured my LMIA and work permit in 4 months. Now I am a Registered Nurse in Toronto."</p>
+                                <div class="testimonial-name">Priya Fernando</div>
+                                <div class="testimonial-role">Work Permit - Toronto, Canada</div>
+                                <div class="testimonial-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-slide" data-index="2" style="display:none;">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar" style="background:linear-gradient(135deg,#0ea5e9,#0284c7);">RS</div>
+                                <p class="testimonial-text">"We sponsored my parents through the PGP program. The documentation was complex but Gen-Ardent's legal team handled everything. My parents received their COPR last month!"</p>
+                                <div class="testimonial-name">Raj & Sumitra Silva</div>
+                                <div class="testimonial-role">Family Sponsorship - Calgary, Canada</div>
+                                <div class="testimonial-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-indicators-custom">
+                        <button class="carousel-dot active" onclick="goToSlide(0)"></button>
+                        <button class="carousel-dot" onclick="goToSlide(1)"></button>
+                        <button class="carousel-dot" onclick="goToSlide(2)"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Visas Processed</div>
+                </div>
+            </div>
+            <div class="col-md-auto d-none d-md-flex align-items-center justify-content-center">
+                <div class="stat-divider"></div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">Success Rate %</div>
+                </div>
+            </div>
+            <div class="col-md-auto d-none d-md-flex align-items-center justify-content-center">
+                <div class="stat-divider"></div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Partner Universities</div>
+                </div>
+            </div>
+            <div class="col-md-auto d-none d-md-flex align-items-center justify-content-center">
+                <div class="stat-divider"></div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section" id="contact">
+    <div class="container">
+        <div class="cta-card reveal">
+            <div class="cta-content">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="cta-title">Ready to Start Your Journey?</h2>
+                        <p class="cta-desc">Book a free consultation with our ICCRC-regulated consultants. No obligation, expert advice tailored to your profile.</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                        <a href="contact.html#consultation" class="btn btn-primary-custom me-2 mb-2">
+                            <i class="bi bi-calendar-check me-2"></i>Book Consultation
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-custom mb-2">
+                            <i class="bi bi-envelope me-2"></i>Contact Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section">
+    <div class="container">
+        <div class="row justify-content-center reveal">
+            <div class="col-lg-6 text-center">
+                <i class="bi bi-envelope-open fs-1 mb-3" style="color:var(--primary);"></i>
+                <h3 class="fw-bold mb-3" style="font-family:'Playfair Display',serif;">Subscribe to Visa Updates</h3>
+                <p class="text-muted mb-4">Get the latest immigration news, policy changes, and scholarship alerts delivered to your inbox.</p>
+                <form id="newsletterForm" class="newsletter-form" onsubmit="return handleNewsletter(event)">
+                    <div class="input-group shadow-sm">
+                        <input type="email" class="form-control newsletter-input" placeholder="Enter your email address" required id="newsletterEmail">
+                        <button class="btn newsletter-btn" type="submit">Subscribe</button>
+                    </div>
+                </form>
+                <div id="newsletterSuccess" class="alert alert-success mt-3 rounded-4 d-none">
+                    <i class="bi bi-check-circle-fill me-2"></i>Thank you for subscribing! Check your inbox for confirmation.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><i class="bi bi-globe-americas me-2" style="color:var(--primary);"></i>Gen-Ardent Immigration</div>
+                <p class="footer-desc">Leading Canadian immigration consultancy based in Sri Lanka, serving clients globally with integrity and excellence since 2011.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="canada-immigration.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Canada Immigration</a></li>
+                    <li><a href="other-countries.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Other Countries</a></li>
+                    <li><a href="legal-services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Legal Services</a></li>
+                    <li><a href="services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>All Services</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Company</h6>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>About Us</a></li>
+                    <li><a href="team.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Our Team</a></li>
+                    <li><a href="success-stories.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Success Stories</a></li>
+                    <li><a href="news.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>News</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="footer-title">Our Offices</h6>
+                <div class="footer-office" style="display: inline-flex;">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Sri Lanka HQ</h6>
+                </div>
+                <div class="footer-office" style="display: inline-flex;">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Galle Branch</h6>
+                </div>
+                <div class="footer-office" style="display: inline-flex;">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Canada Office</h6>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom row align-items-center">
+            <div class="col-md-6 small" style="color:rgba(255,255,255,0.4);">
+                &copy; 2026 Gen-Ardent Immigration Inc. All rights reserved.
+            </div>
+            <div class="col-md-6 text-md-end small" style="color:rgba(255,255,255,0.4);">
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:16px;">Privacy Policy</a>
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- TRUST FOOTER -->
+    <div class="trust-footer">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-3 text-center">
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ICCRC<br>Regulated</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ISO<br>9001:2015</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CAPIC<br>Member</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">SLAA<br>Accredited</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CCI<br>France</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">Secure<br>SSL</div></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- EXTERNAL RESOURCES -->
+<div class="py-3 text-center" style="background:var(--footer-bg);border-top:1px solid rgba(255,255,255,0.05);">
+    <div class="container">
+        <div class="small" style="color:rgba(255,255,255,0.3);">
+            Official Resources: 
+            <a href="https://www.immigration.gov.lk" target="_blank" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:8px;">Sri Lanka Immigration</a> | 
+            <a href="https://www.mfa.gov.lk" target="_blank" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:8px;">Ministry of Foreign Affairs</a> | 
+            <a href="https://www.srilanka.travel" target="_blank" style="color:rgba(255,255,255,0.4);text-decoration:none;">Tourism Authority</a>
+        </div>
+    </div>
+</div>
+
+<!-- CHATBOT -->
+<div class="chatbot-widget">
+    <button class="chatbot-toggle" onclick="toggleChatbot()">
+        <i class="bi bi-chat-dots-fill"></i>
+    </button>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header d-flex justify-content-between align-items-center">
+            <div><i class="bi bi-robot me-2"></i><strong>Gen-Ardent Assistant</strong></div>
+            <button class="btn btn-sm btn-link text-white" onclick="toggleChatbot()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotMessages">
+            <div class="chat-msg bot">
+                <div class="fw-bold mb-1" style="color:var(--primary);"><i class="bi bi-robot me-1"></i>Assistant</div>
+                Hello! I am your immigration assistant. How can I help you today?
+            </div>
+            <div class="mb-3">
+                <button class="quick-reply" onclick="sendQuickReply('visa process')">Visa Process</button>
+                <button class="quick-reply" onclick="sendQuickReply('study abroad')">Study Abroad</button>
+                <button class="quick-reply" onclick="sendQuickReply('consultation')">Book Consultation</button>
+                <button class="quick-reply" onclick="sendQuickReply('work visa')">Work Visa</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <form onsubmit="return handleChatbotSubmit(event)">
+                <div class="input-group">
+                    <input type="text" class="form-control chatbot-input" id="chatbotInput" placeholder="Type your question...">
+                    <button class="btn chatbot-send" type="submit"><i class="bi bi-send"></i></button>
+                </div>
+            </form>
+            <div class="text-center mt-2">
+                <a href="contact.html" class="small text-primary text-decoration-none" style="color:var(--primary)!important;">Talk to a human consultant <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SCROLL TOP -->
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()"><i class="bi bi-chevron-double-up fs-6"></i>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

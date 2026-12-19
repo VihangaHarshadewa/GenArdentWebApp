@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<head>
+<title>Canada Immigration Services | Gen-Ardent Immigration Inc</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+
+.page-header { 
+    background: var(--gradient-hero); 
+    padding: 120px 0 80px; 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.page-header::before { 
+    content: ''; 
+    position: absolute; 
+    inset: 0; 
+    background: url('assets/images/image06.jpg') center/cover; 
+    opacity: 0.1; 
+}
+
+.page-header h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: clamp(2rem, 5vw, 3.5rem); 
+    font-weight: 800; 
+    color: white; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.page-header p { 
+    color: rgba(255,255,255,0.7); 
+    font-size: 1.1rem; 
+    position: relative; 
+    z-index: 1; 
+    max-width: 600px; 
+}
+
+.service-detail { 
+    padding: 80px 0; 
+}
+
+.step-card { 
+    background: var(--card-bg); 
+    border-radius: 20px; 
+    padding: 30px; 
+    border: 1px solid var(--card-border); 
+    transition: all 0.3s; 
+    height: 100%; 
+}
+
+.step-card:hover { 
+    transform: translateY(-8px); 
+    box-shadow: var(--shadow-medium); 
+}
+
+.step-number { 
+    width: 50px; 
+    height: 50px; 
+    background: var(--gradient-primary); 
+    border-radius: 14px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    font-weight: 800; 
+    font-size: 1.2rem; 
+    margin-bottom: 16px;
+}
+
+.doc-list { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.doc-list li { 
+    display: flex; 
+    align-items: center;
+    gap: 12px; 
+    padding: 12px 16px; 
+    background: var(--light); 
+    border-radius: 12px; 
+    margin-bottom: 8px; 
+    transition: all 0.2s; 
+}
+
+.doc-list li:hover { 
+    background: rgba(196,30,58,0.05); 
+}
+
+.doc-list li i { 
+    color: var(--primary); 
+    font-size: 1.1rem; 
+}
+
+.accordion-item { 
+    border: none; 
+    margin-bottom: 12px; 
+    border-radius: 16px; 
+    overflow: hidden;
+}
+
+.accordion-button { 
+    border-radius: 16px !important; 
+    padding: 20px 24px; 
+    font-weight: 600; 
+    background: var(--card-bg); 
+    box-shadow: var(--shadow-soft); 
+    color: var(--dark); 
+}
+
+.accordion-button:not(.collapsed) { 
+    background: var(--primary); 
+    color: white; 
+    box-shadow: 0 8px 30px rgba(196,30,58,0.2); 
+}
+
+.accordion-button:focus { 
+    box-shadow: none; 
+}
+
+.accordion-body { 
+    padding: 24px; 
+    background: var(--card-bg); 
+    color: var(--gray); 
+    line-height: 1.7; 
+}
+
+.inquiry-form { 
+    background: var(--card-bg); 
+    border-radius: 24px; 
+    padding: 40px; 
+    box-shadow: var(--shadow-medium); 
+    border: 1px solid var(--card-border); 
+}
+
+.form-control-custom { 
+    border: 2px solid var(--input-border); 
+    border-radius: 14px; 
+    padding: 14px 18px; 
+    font-size: 0.95rem; 
+    transition: all 0.3s; 
+    background: var(--input-bg); 
+    color: var(--dark); 
+}
+
+.form-control-custom:focus { 
+    border-color: var(--primary); 
+    box-shadow: 0 0 0 4px rgba(196,30,58,0.1); 
+}
+
+.breadcrumb-custom { 
+    background: transparent; 
+    padding: 0; 
+    margin-bottom: 20px; 
+}
+
+.breadcrumb-custom a { 
+    color: rgba(255,255,255,0.6); 
+    text-decoration: none; 
+}
+
+.breadcrumb-custom a:hover { 
+    color: white; 
+}
+
+.breadcrumb-custom .active { 
+    color: var(--accent); 
+}
+
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+        <div class="loader-maple">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L55 25 L75 15 L65 35 L85 30 L70 45 L90 50 L70 55 L85 70 L65 65 L75 85 L55 75 L50 95 L45 75 L25 85 L35 65 L15 70 L30 55 L10 50 L30 45 L15 30 L35 35 L25 15 L45 25 Z"/>
+            </svg>
+        </div>
+        <div class="loader-text">GEN-ARDENT</div>
+    </div>
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 d-flex align-items-center gap-4">
+                <a href="tel:+94112345678"><i class="bi bi-telephone-fill me-1"></i> +94 11 234 5678</a>
+                <a href="mailto:info@genardent.com"><i class="bi bi-envelope-fill me-1"></i> info@genardent.com</a>
+            </div>
+            <div class="col-md-6 text-md-end d-none d-md-block">
+                <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="assets/logo/logo.png" class="brand-logo" width="60" height="auto">
+            Gen-Ardent
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item active" href="canada-immigration.html"><i class="bi bi-flag-fill me-2 text-danger"></i>Canada Immigration</a></li>
+                        <li><a class="dropdown-item" href="other-countries.html"><i class="bi bi-globe me-2 text-primary"></i>Other Countries</a></li>
+                        <li><a class="dropdown-item" href="legal-services.html"><i class="bi bi-shield-check me-2 text-success"></i>Legal Services</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="success-stories.html">Success Stories</a></li>
+                <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="contact.html#consultation" class="btn btn-consult">Book Consultation</a>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <div class="nav-search" id="navSearch">
+                        <button type="button" class="nav-search-toggle" id="navSearchToggle" onclick="toggleNavSearch(event)" aria-label="Search" aria-expanded="false" title="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        <div class="nav-search-dropdown">
+                            <form class="nav-search-form" onsubmit="return submitNavSearch(event)">
+                                <input type="text" class="nav-search-input" id="navSearchInput" placeholder="Search the site..." autocomplete="off" aria-label="Search the site">
+                                <button type="submit" class="nav-search-submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+                            </form>
+                            <div class="nav-search-results" id="navSearchResults"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item ms-lg-1">
+                    <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+                        <i class="bi bi-moon-stars"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb" class="breadcrumb-custom">
+            <a href="index.html">Home</a> <span style="color:rgba(255,255,255,0.4);">/</span> <a href="index.html">Services</a> <span style="color:rgba(255,255,255,0.4);">/</span> <span class="active">Canada Immigration</span>
+        </nav>
+        <h1>Canada Immigration Services</h1>
+        <p>Your pathway to permanent residency, work permits, study visas, and family sponsorship in Canada. ICCRC regulated consultants with 95% success rate.</p>
+    </div>
+</section>
+
+<!-- SERVICE OVERVIEW -->
+<section class="service-detail">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <div class="section-heading text-start reveal" style="margin-bottom:40px;">
+                    <div class="section-label" style="margin-left:0;">Our Pathways</div>
+                    <h2 class="section-title" style="text-align:left;margin-left:0;">How We Help You<br>Immigrate to Canada</h2>
+                </div>
+
+                <!-- Steps -->
+                <div class="row g-4 mb-5">
+                    <div class="col-md-6 reveal">
+                        <div class="step-card">
+                            <div class="step-number">01</div>
+                            <h5 class="fw-bold mb-2">Free Assessment</h5>
+                            <p class="text-muted mb-0">Complete our eligibility assessment. Our ICCRC consultants evaluate your profile, education, work experience, and language skills.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 reveal" style="transition-delay:0.1s;">
+                        <div class="step-card">
+                            <div class="step-number">02</div>
+                            <h5 class="fw-bold mb-2">Strategy Development</h5>
+                            <p class="text-muted mb-0">We create a customized immigration strategy based on your profile, selecting the best program: Express Entry, PNP, or other pathways.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 reveal" style="transition-delay:0.2s;">
+                        <div class="step-card">
+                            <div class="step-number">03</div>
+                            <h5 class="fw-bold mb-2">Document Preparation</h5>
+                            <p class="text-muted mb-0">Our team prepares and reviews all required documents, ensuring accuracy and completeness to maximize your approval chances.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 reveal" style="transition-delay:0.3s;">
+                        <div class="step-card">
+                            <div class="step-number">04</div>
+                            <h5 class="fw-bold mb-2">Submission & Follow-up</h5>
+                            <p class="text-muted mb-0">We submit your application and monitor its progress, handling any requests for additional information from IRCC.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programs -->
+                <h3 class="fw-bold mb-4" style="font-family:'Playfair Display',serif;">Immigration Programs</h3>
+                <div class="accordion" id="programsAccordion">
+                    <div class="accordion-item reveal">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#expressEntry">
+                                <i class="bi bi-lightning-charge-fill me-2"></i> Express Entry System
+                            </button>
+                        </h2>
+                        <div id="expressEntry" class="accordion-collapse collapse show" data-bs-parent="#programsAccordion">
+                            <div class="accordion-body">
+                                <p>The fastest pathway to Canadian permanent residency for skilled workers. We manage your CRS profile, improve your score, and submit your application.</p>
+                                <div class="row g-2 mt-3">
+                                    <div class="col-auto"><span class="badge bg-primary">Federal Skilled Worker</span></div>
+                                    <div class="col-auto"><span class="badge bg-primary">Canadian Experience Class</span></div>
+                                    <div class="col-auto"><span class="badge bg-primary">Federal Skilled Trades</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item reveal">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pnp">
+                                <i class="bi bi-geo-alt-fill me-2"></i> Provincial Nominee Programs (PNP)
+                            </button>
+                        </h2>
+                        <div id="pnp" class="accordion-collapse collapse" data-bs-parent="#programsAccordion">
+                            <div class="accordion-body">
+                                <p>Each Canadian province has its own nomination program. We match your profile with the best province and handle the nomination process.</p>
+                                <div class="row g-2 mt-3">
+                                    <div class="col-auto"><span class="badge bg-info text-dark">Ontario</span></div>
+                                    <div class="col-auto"><span class="badge bg-info text-dark">British Columbia</span></div>
+                                    <div class="col-auto"><span class="badge bg-info text-dark">Alberta</span></div>
+                                    <div class="col-auto"><span class="badge bg-info text-dark">Nova Scotia</span></div>
+                                    <div class="col-auto"><span class="badge bg-info text-dark">Manitoba</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item reveal">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#study">
+                                <i class="bi bi-mortarboard-fill me-2"></i> Study Permits
+                            </button>
+                        </h2>
+                        <div id="study" class="accordion-collapse collapse" data-bs-parent="#programsAccordion">
+                            <div class="accordion-body">
+                                <p>Study in Canada at top universities with scholarships up to 50%. We handle university selection, admission, and visa processing.</p>
+                                <ul class="doc-list mt-3">
+                                    <li><i class="bi bi-check-circle-fill"></i> University application assistance</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Scholarship matching</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Study permit application</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Post-graduation work permit</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item reveal">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work">
+                                <i class="bi bi-briefcase-fill me-2"></i> Work Permits & LMIA
+                            </button>
+                        </h2>
+                        <div id="work" class="accordion-collapse collapse" data-bs-parent="#programsAccordion">
+                            <div class="accordion-body">
+                                <p>Canada urgently needs skilled workers. We secure LMIA-supported work permits with pathways to permanent residency.</p>
+                                <ul class="doc-list mt-3">
+                                    <li><i class="bi bi-check-circle-fill"></i> Employer matching</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> LMIA application</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Open work permits</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Intra-company transfers</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item reveal">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#family">
+                                <i class="bi bi-heart-fill me-2"></i> Family Sponsorship
+                            </button>
+                        </h2>
+                        <div id="family" class="accordion-collapse collapse" data-bs-parent="#programsAccordion">
+                            <div class="accordion-body">
+                                <p>Reunite your family in Canada through spousal sponsorship, parent & grandparent programs, and dependent visas.</p>
+                                <ul class="doc-list mt-3">
+                                    <li><i class="bi bi-check-circle-fill"></i> Spousal sponsorship</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Parent & Grandparent Program</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Dependent child visas</li>
+                                    <li><i class="bi bi-check-circle-fill"></i> Super visa for parents</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== FAMILY SPONSORSHIP DEDICATED SECTION ===== -->
+                <div class="mt-5 pt-2 reveal">
+                    <div style="background:linear-gradient(135deg,rgba(196,30,58,0.06),rgba(26,58,92,0.06));border:2px solid rgba(196,30,58,0.15);border-radius:24px;padding:36px;">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div style="width:56px;height:56px;background:var(--gradient-primary);border-radius:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <i class="bi bi-people-fill text-white fs-4"></i>
+                            </div>
+                            <div>
+                                <span class="badge bg-danger mb-1">Featured Program</span>
+                                <h3 class="fw-bold mb-0" style="font-family:'Playfair Display',serif;">Family Sponsorship Program</h3>
+                            </div>
+                        </div>
+                        <p class="text-muted mb-4" style="font-size:1rem;line-height:1.7;">Canada believes families belong together. As a Canadian citizen or permanent resident, you can sponsor eligible family members to join you. Gen-Ardent's dedicated family reunification team manages every document, timeline, and submission — so you can focus on the reunion ahead.</p>
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <div style="background:var(--card-bg);border-radius:16px;padding:20px;border:1px solid var(--card-border);">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="bi bi-heart-fill text-danger"></i>
+                                        <h6 class="fw-bold mb-0">Spousal & Partner Sponsorship</h6>
+                                    </div>
+                                    <p class="text-muted small mb-0">Sponsor your spouse, common-law partner, or conjugal partner for Canadian PR. Includes outland and inland applications.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div style="background:var(--card-bg);border-radius:16px;padding:20px;border:1px solid var(--card-border);">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="bi bi-house-heart-fill text-warning"></i>
+                                        <h6 class="fw-bold mb-0">Parent & Grandparent Program (PGP)</h6>
+                                    </div>
+                                    <p class="text-muted small mb-0">Annual PGP lottery sponsorship for parents and grandparents. We prepare your profile to maximize lottery selection chances.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div style="background:var(--card-bg);border-radius:16px;padding:20px;border:1px solid var(--card-border);">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="bi bi-person-hearts text-success"></i>
+                                        <h6 class="fw-bold mb-0">Super Visa for Parents</h6>
+                                    </div>
+                                    <p class="text-muted small mb-0">A 10-year multi-entry Super Visa lets parents and grandparents visit Canada for up to 5 years per entry — no lottery required.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div style="background:var(--card-bg);border-radius:16px;padding:20px;border:1px solid var(--card-border);">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="bi bi-star-fill" style="color:#7c3aed;"></i>
+                                        <h6 class="fw-bold mb-0">Dependent Children</h6>
+                                    </div>
+                                    <p class="text-muted small mb-0">Sponsor dependent children under 22 years of age for Canadian PR alongside the primary applicant or as an after-entry sponsorship.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="contact.html#consultation" class="btn btn-primary-custom">
+                            <i class="bi bi-people me-2"></i>Start Family Sponsorship Application
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Required Documents -->
+                <h3 class="fw-bold mb-4 mt-5" style="font-family:'Playfair Display',serif;">Required Documents</h3>
+                <div class="row g-3 reveal">
+                    <div class="col-md-6">
+                        <ul class="doc-list">
+                            <li><i class="bi bi-file-earmark-text"></i> Valid Passport</li>
+                            <li><i class="bi bi-file-earmark-text"></i> Educational Certificates</li>
+                            <li><i class="bi bi-file-earmark-text"></i> Language Test Results (IELTS/CELPIP)</li>
+                            <li><i class="bi bi-file-earmark-text"></i> Work Experience Letters</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="doc-list">
+                            <li><i class="bi bi-file-earmark-text"></i> Police Clearance Certificate</li>
+                            <li><i class="bi bi-file-earmark-text"></i> Medical Examination</li>
+                            <li><i class="bi bi-file-earmark-text"></i> Proof of Funds</li>
+                            <li><i class="bi bi-file-earmark-text"></i> Photos (per specifications)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inquiry Form Sidebar -->
+            <div class="col-lg-4">
+                <div class="inquiry-form sticky-lg-top" style="top:100px;">
+                    <h4 class="fw-bold mb-4" style="font-family:'Playfair Display',serif;"><i class="bi bi-send-fill me-2 text-primary"></i>Get a Free Assessment</h4>
+                    <form id="inquiryForm" onsubmit="return submitInquiry(event)">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Full Name *</label>
+                            <input type="text" class="form-control form-control-custom" required placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email *</label>
+                            <input type="email" class="form-control form-control-custom" required placeholder="john@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Phone *</label>
+                            <input type="tel" class="form-control form-control-custom" required placeholder="+94 71 234 5678">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Interested Program *</label>
+                            <select class="form-control form-control-custom" required>
+                                <option value="">Select a program</option>
+                                <option>Express Entry</option>
+                                <option>Provincial Nominee</option>
+                                <option>Study Permit</option>
+                                <option>Work Permit</option>
+                                <option>Family Sponsorship</option>
+                                <option>Business Immigration</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Upload CV/Resume (PDF/DOC)</label>
+                            <input type="file" class="form-control form-control-custom" accept=".pdf,.doc,.docx" onchange="validateFileUpload(this)">
+                            <div class="form-text text-muted">Max 5MB. PDF or Word only.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Message</label>
+                            <textarea class="form-control form-control-custom" rows="3" placeholder="Tell us about your situation..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom w-100">
+                            <i class="bi bi-send me-2"></i>Submit Inquiry
+                        </button>
+                    </form>
+                    <div id="inquirySuccess" class="alert alert-success mt-3 rounded-4 d-none">
+                        <i class="bi bi-check-circle-fill me-2"></i>Thank you! We will contact you within 24 hours.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-card reveal">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Start Your Canadian Journey Today</h2>
+                <p class="cta-desc mx-auto" style="max-width:600px;">Book a free consultation with our ICCRC-regulated consultants and get a personalized immigration roadmap.</p>
+                <a href="contact.html#consultation" class="btn btn-primary-custom mt-3">
+                    <i class="bi bi-calendar-check me-2"></i>Book Free Consultation
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><i class="bi bi-globe-americas me-2" style="color:var(--primary);"></i>Gen-Ardent Immigration</div>
+                <p class="footer-desc">Leading Canadian immigration consultancy based in Sri Lanka, serving clients globally with integrity and excellence since 2011.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="canada-immigration.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Canada Immigration</a></li>
+                    <li><a href="other-countries.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Other Countries</a></li>
+                    <li><a href="legal-services.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Legal Services</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h6 class="footer-title">Company</h6>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>About Us</a></li>
+                    <li><a href="team.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Our Team</a></li>
+                    <li><a href="success-stories.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>Success Stories</a></li>
+                    <li><a href="news.html"><i class="bi bi-chevron-right" style="font-size:0.7rem;color:var(--primary);"></i>News</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4">
+                <h6 class="footer-title">Contact</h6>
+                <div class="footer-office">
+                    <h6><i class="bi bi-geo-alt-fill me-2" style="color:var(--primary);"></i>Sri Lanka HQ</h6>
+                    <p>45 Galle Road, Kollupitiya, Colombo 03</p>
+                    <p><a href="tel:+94112345678" style="color:rgba(255,255,255,0.5);text-decoration:none;">+94 11 234 5678</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom row align-items-center">
+            <div class="col-md-6 small" style="color:rgba(255,255,255,0.4);">&copy; 2026 Gen-Ardent Immigration Inc.</div>
+            <div class="col-md-6 text-md-end small" style="color:rgba(255,255,255,0.4);">
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:16px;">Privacy</a>
+                <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">Terms</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="trust-footer">
+        <div class="container">
+            <div class="row align-items-center justify-content-center g-3 text-center">
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ICCRC<br>Regulated</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">ISO<br>9001:2015</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CAPIC<br>Member</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">SLAA<br>Accredited</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">CCI<br>France</div></div>
+                <div class="col-4 col-md-2"><div class="trust-footer-item">Secure<br>SSL</div></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- CHATBOT -->
+<div class="chatbot-widget">
+    <button class="chatbot-toggle" onclick="toggleChatbot()"><i class="bi bi-chat-dots-fill"></i></button>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header d-flex justify-content-between align-items-center">
+            <div><i class="bi bi-robot me-2"></i><strong>Gen-Ardent Assistant</strong></div>
+            <button class="btn btn-sm btn-link text-white" onclick="toggleChatbot()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="chatbot-body" id="chatbotMessages">
+            <div class="chat-msg bot">
+                <div class="fw-bold mb-1" style="color:var(--primary);"><i class="bi bi-robot me-1"></i>Assistant</div>
+                Hello! I am your immigration assistant. How can I help you with Canada immigration today?
+            </div>
+            <div class="mb-3">
+                <button class="quick-reply" onclick="sendQuickReply('visa process')">Visa Process</button>
+                <button class="quick-reply" onclick="sendQuickReply('study abroad')">Study Abroad</button>
+                <button class="quick-reply" onclick="sendQuickReply('consultation')">Consultation</button>
+                <button class="quick-reply" onclick="sendQuickReply('work visa')">Work Visa</button>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <form onsubmit="return handleChatbotSubmit(event)">
+                <div class="input-group">
+                    <input type="text" class="form-control chatbot-input" id="chatbotInput" placeholder="Type your question...">
+                    <button class="btn chatbot-send" type="submit"><i class="bi bi-send"></i></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()"><i class="bi bi-chevron-double-up fs-6"></i>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+function submitInquiry(e) {
+    e.preventDefault();
+    if (!validateForm('inquiryForm')) return false;
+    document.getElementById('inquirySuccess').classList.remove('d-none');
+    document.getElementById('inquiryForm').reset();
+    setTimeout(() => document.getElementById('inquirySuccess').classList.add('d-none'), 5000);
+    return false;
+}
+</script>
+</body>
+</html>
